@@ -15,10 +15,7 @@ function render() {
   const nodes = shown.map(v => {
     const card = document.createElement("li");
     const title = document.createElement("h2");
-    const icon = document.createElement("span");
-    icon.textContent = v.simpleIcon.value + " ";
-    icon.setAttribute("aria-hidden", "true");
-    title.append(icon, v.name);
+    title.textContent = v.name;
     const description = document.createElement("p");
     description.textContent = v.description || "説明はありません。";
     const audio = document.createElement("audio");

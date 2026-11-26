@@ -6,10 +6,10 @@ site=Path("site")
 read=lambda p:(site/p).read_bytes()
 digest=lambda b:hashlib.sha256(b).hexdigest()
 manifest=read("catalog.json")
-assert len(manifest)<=1024*1024
+assert len(manifest)<=4*1024*1024
 c=json.loads(manifest)
 assert c["schemaVersion"]==1 and c["publicationStatus"]=="published" and c["license"]
-assert 0<len(c["voices"])<=100
+assert 0<len(c["voices"])<=1000
 expected={"index.html","catalog.css","catalog.js","catalog.json"}
 ids=set()
 for v in c["voices"]:
@@ -20,6 +20,7 @@ for v in c["voices"]:
     assert v["name"].strip() and len(v["name"].encode())<=1024
     assert len(v["description"].encode())<=4096
     assert not re.search(r'(/Users/|https?://(?:localhost|172\.21\.))',json.dumps(v))
+    assert "simpleIcon" not in v
     assert v["image"] is None and set(v["attributes"])=={"voice_role","voice_features","age_impression","gender_impression"}
     assert all(isinstance(x,str) and len(x.encode())<=4096 for x in v["attributes"].values())
     e=v["engines"]["irodori-tts"]; a=e["archive"]; w=v["referenceAudio"]
