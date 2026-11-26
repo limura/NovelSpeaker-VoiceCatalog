@@ -806,13 +806,13 @@
       "engines": {
         "irodori-tts": {
           "archive": {
-            "bytes": 17779,
+            "bytes": 17775,
             "catalogID": "45b1f747-84b5-4f11-b315-7f62bfeb5610",
             "includesReferenceWav": false,
             "internalVoiceID": "45b1f747-84b5-4f11-b315-7f62bfeb5610",
             "rightsStatus": "approved",
-            "sha256": "614c8bdc8bfe8c2b9beb592b0879efd2bd34df015543a2a515f452a25859fb14",
-            "url": "assets/45b1f747-84b5-4f11-b315-7f62bfeb5610/voice-614c8bdc8bfe8c2b.novelspeaker-voice+zip"
+            "sha256": "1e35bff2f8f092310a1233af7080ccb1470f4be4a284c8b3b009a02fd3fff526",
+            "url": "assets/45b1f747-84b5-4f11-b315-7f62bfeb5610/voice-1e35bff2f8f09231.novelspeaker-voice+zip"
           },
           "compatibility": "assets/45b1f747-84b5-4f11-b315-7f62bfeb5610/compatibility-4b7e2eca7791570e.json",
           "sha256": "c3bc4ac59fedc43ab63f919e3d737768e7dd90d4e2ff71d07f501e8982f6a746"
@@ -820,7 +820,7 @@
       },
       "id": "45b1f747-84b5-4f11-b315-7f62bfeb5610",
       "image": null,
-      "name": "女性 エッチなお姉さん1",
+      "name": "女性 妖艶なお姉さん1",
       "provenance": {
         "generator": "Irodori-TTS (Aratako)",
         "model": {
@@ -2214,13 +2214,13 @@
       "engines": {
         "irodori-tts": {
           "archive": {
-            "bytes": 11763,
+            "bytes": 11760,
             "catalogID": "d2a4b3ea-e3c0-4f02-9fef-6622bc8c4bfb",
             "includesReferenceWav": false,
             "internalVoiceID": "d2a4b3ea-e3c0-4f02-9fef-6622bc8c4bfb",
             "rightsStatus": "approved",
-            "sha256": "9e535072081401fdad608c83088edf3f3f695ef7407a617c1854c2f2799021c3",
-            "url": "assets/d2a4b3ea-e3c0-4f02-9fef-6622bc8c4bfb/voice-9e535072081401fd.novelspeaker-voice+zip"
+            "sha256": "4fd66cc3f730cf934468121467dcea3959965242e015987389c696173106bd64",
+            "url": "assets/d2a4b3ea-e3c0-4f02-9fef-6622bc8c4bfb/voice-4fd66cc3f730cf93.novelspeaker-voice+zip"
           },
           "compatibility": "assets/d2a4b3ea-e3c0-4f02-9fef-6622bc8c4bfb/compatibility-4b7e2eca7791570e.json",
           "sha256": "8c8ecefc791af134cc0372893eb477dd8fa159443729ddbf0c15e3dba8fb55b3"
@@ -2228,7 +2228,7 @@
       },
       "id": "d2a4b3ea-e3c0-4f02-9fef-6622bc8c4bfb",
       "image": null,
-      "name": "女性 エッチなお姉さん2",
+      "name": "女性 妖艶なお姉さん2",
       "provenance": {
         "generator": "Irodori-TTS (Aratako)",
         "model": {
