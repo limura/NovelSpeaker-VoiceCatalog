@@ -1,0 +1,2733 @@
+{
+  "license": "ことせかい音声カタログ利用案内",
+  "publicationStatus": "published",
+  "schemaVersion": 1,
+  "voices": [
+    {
+      "attributes": {
+        "age_impression": "",
+        "gender_impression": "masculine",
+        "voice_features": "何か含みのある話し方。微妙に印象に残る声",
+        "voice_role": "悪徳商人、悪代官"
+      },
+      "description": "何か含みのある話し方。微妙に印象に残る声",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 10466,
+            "catalogID": "01d4d405-c97f-4208-bfc7-e54df93692b7",
+            "includesReferenceWav": false,
+            "internalVoiceID": "01d4d405-c97f-4208-bfc7-e54df93692b7",
+            "rightsStatus": "approved",
+            "sha256": "a2bbae4a89791a62ad2e55ef3161afe4b119ee2bfa586bde84eb20c153c8addd",
+            "url": "assets/01d4d405-c97f-4208-bfc7-e54df93692b7/voice-a2bbae4a89791a62.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/01d4d405-c97f-4208-bfc7-e54df93692b7/compatibility-4b7e2eca7791570e.json",
+          "sha256": "e3482c9904a84ddaa54baec039256e53fbc5469412739511c44b6721418b31a0"
+        }
+      },
+      "id": "01d4d405-c97f-4208-bfc7-e54df93692b7",
+      "image": null,
+      "name": "男性 嫌味な男2",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "ことせかい「説明から声を作る」"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 537644,
+        "sha256": "7993cf072a26ce9cc92c6a3a7ed40dbd324fcfcb99440926c4388ad109c63ada"
+      },
+      "referenceWav": "assets/01d4d405-c97f-4208-bfc7-e54df93692b7/preview-7993cf072a26ce9c.wav",
+      "simpleIcon": {
+        "value": "📥"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "10代～40代",
+        "gender_impression": "feminine",
+        "voice_features": "よく通る声、少しきつめな話し方",
+        "voice_role": "武闘家、拳法家"
+      },
+      "description": "よく通る声、少しきつめな話し方",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 14818,
+            "catalogID": "01e25dc7-9e95-4b0f-85fc-092e320d2409",
+            "includesReferenceWav": false,
+            "internalVoiceID": "01e25dc7-9e95-4b0f-85fc-092e320d2409",
+            "rightsStatus": "approved",
+            "sha256": "b0807e9e64755493089e7d3dbbfdf4676cd31f0fc1b4cf7fa8a1a34417c92015",
+            "url": "assets/01e25dc7-9e95-4b0f-85fc-092e320d2409/voice-b0807e9e64755493.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/01e25dc7-9e95-4b0f-85fc-092e320d2409/compatibility-4b7e2eca7791570e.json",
+          "sha256": "ffcd79271997f42bc3c96b8fed0b0dd43343cbd985533edb806c01400f17306e"
+        }
+      },
+      "id": "01e25dc7-9e95-4b0f-85fc-092e320d2409",
+      "image": null,
+      "name": "女性 職人気質2",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 398380,
+        "sha256": "f57e8da2b272fab7cd51a5b89ee6d9056e31445d04b2c6213f049b5d56c49e12"
+      },
+      "referenceWav": "assets/01e25dc7-9e95-4b0f-85fc-092e320d2409/preview-f57e8da2b272fab7.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "10代～30代",
+        "gender_impression": "feminine",
+        "voice_features": "少し高飛車な話し方",
+        "voice_role": "市民、同僚"
+      },
+      "description": "少し高飛車な話し方",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 14689,
+            "catalogID": "02317e0f-ecc5-4cdc-83a6-7da894663843",
+            "includesReferenceWav": false,
+            "internalVoiceID": "02317e0f-ecc5-4cdc-83a6-7da894663843",
+            "rightsStatus": "approved",
+            "sha256": "615175fb5d95ce6efc15ff120e64b154dd45240b4997e0ea3b9d2592e08889d7",
+            "url": "assets/02317e0f-ecc5-4cdc-83a6-7da894663843/voice-615175fb5d95ce6e.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/02317e0f-ecc5-4cdc-83a6-7da894663843/compatibility-4b7e2eca7791570e.json",
+          "sha256": "e2aae2c20cf4671774f8e331a089a42cbe67f9f2b8a6732dce6ed87d3dddf393"
+        }
+      },
+      "id": "02317e0f-ecc5-4cdc-83a6-7da894663843",
+      "image": null,
+      "name": "女性 市民1",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 395564,
+        "sha256": "39c5b0d30f23e8e99e9914cbbd9e52742b1e7989c3858fa97475dd43a2008834"
+      },
+      "referenceWav": "assets/02317e0f-ecc5-4cdc-83a6-7da894663843/preview-39c5b0d30f23e8e9.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "10代～30代",
+        "gender_impression": "feminine",
+        "voice_features": "媚びた感じの話し方",
+        "voice_role": "同僚、人懐っこい"
+      },
+      "description": "人懐っこい感じ",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 9825,
+            "catalogID": "023f76ac-aa8b-41d6-98aa-524ccadd9376",
+            "includesReferenceWav": false,
+            "internalVoiceID": "023f76ac-aa8b-41d6-98aa-524ccadd9376",
+            "rightsStatus": "approved",
+            "sha256": "3ea568d49b80c69ddad3d6342fa75b5737ea62bf8541c19567d26c708b6944b5",
+            "url": "assets/023f76ac-aa8b-41d6-98aa-524ccadd9376/voice-3ea568d49b80c69d.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/023f76ac-aa8b-41d6-98aa-524ccadd9376/compatibility-4b7e2eca7791570e.json",
+          "sha256": "27a994a90829a961c4e3fc293ab3fff7083be6b8ec031dead552d99016d8c9bd"
+        }
+      },
+      "id": "023f76ac-aa8b-41d6-98aa-524ccadd9376",
+      "image": null,
+      "name": "女性 同僚1",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 249644,
+        "sha256": "f66d90595890002560e249bb4fdcc358676a78eb1111fe6d323e5415d8028f95"
+      },
+      "referenceWav": "assets/023f76ac-aa8b-41d6-98aa-524ccadd9376/preview-f66d905958900025.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "10代～40代",
+        "gender_impression": "feminine",
+        "voice_features": "少し含んだ話し方",
+        "voice_role": "同僚、頼れる相棒、悪戯好き"
+      },
+      "description": "少し含んだ話し方",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 14433,
+            "catalogID": "0816e44e-0638-4bb3-908e-e3a55d3fc436",
+            "includesReferenceWav": false,
+            "internalVoiceID": "0816e44e-0638-4bb3-908e-e3a55d3fc436",
+            "rightsStatus": "approved",
+            "sha256": "2cf97b46c6fc1a3ccbde7c07ff776c0da646c2657f8c0c221de231a8e8f1b832",
+            "url": "assets/0816e44e-0638-4bb3-908e-e3a55d3fc436/voice-2cf97b46c6fc1a3c.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/0816e44e-0638-4bb3-908e-e3a55d3fc436/compatibility-4b7e2eca7791570e.json",
+          "sha256": "44361ec58022fd78c3be29b4c6ba01532edbcfbb261e27ba73573b3807c27144"
+        }
+      },
+      "id": "0816e44e-0638-4bb3-908e-e3a55d3fc436",
+      "image": null,
+      "name": "女性 同僚2",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 387884,
+        "sha256": "4c4181329842323c9573432165a2837c0a5ca65b9bcd61a00ddf2548496ba842"
+      },
+      "referenceWav": "assets/0816e44e-0638-4bb3-908e-e3a55d3fc436/preview-4c4181329842323c.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "",
+        "gender_impression": "feminine",
+        "voice_features": "低めの声、落ち着いて一定の速度で話す",
+        "voice_role": "ナレーション、地の文の読み上げ"
+      },
+      "description": "低めの声、落ち着いて一定の速度で話す",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 17898,
+            "catalogID": "12fc8f02-7534-4b8a-991e-99115a5c72a2",
+            "includesReferenceWav": false,
+            "internalVoiceID": "12fc8f02-7534-4b8a-991e-99115a5c72a2",
+            "rightsStatus": "approved",
+            "sha256": "2485066eab7d4f92058120015736b1618d53592df225a98c045b9b0dce41e444",
+            "url": "assets/12fc8f02-7534-4b8a-991e-99115a5c72a2/voice-2485066eab7d4f92.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/12fc8f02-7534-4b8a-991e-99115a5c72a2/compatibility-4b7e2eca7791570e.json",
+          "sha256": "b6bf442a2729aeb31bccab2d445d679b5019f9a7c8c23494ac84c831eebfacf7"
+        }
+      },
+      "id": "12fc8f02-7534-4b8a-991e-99115a5c72a2",
+      "image": null,
+      "name": "女性 ナレーター1",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "ことせかい「説明から声を作る」"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 488794,
+        "sha256": "74fdf0c06c0cfd69752e04d3fb71c536588884dd149c22df2aca811c6b53feaf"
+      },
+      "referenceWav": "assets/12fc8f02-7534-4b8a-991e-99115a5c72a2/preview-74fdf0c06c0cfd69.wav",
+      "simpleIcon": {
+        "value": "📥"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "20代～30代",
+        "gender_impression": "feminine",
+        "voice_features": "落ち着いた声、魅力的な余韻がある",
+        "voice_role": "誠実、柔和"
+      },
+      "description": "落ち着いた声、魅力的な余韻がある",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 12636,
+            "catalogID": "152dfc32-6d3d-4802-99e5-c3945f08ba39",
+            "includesReferenceWav": false,
+            "internalVoiceID": "152dfc32-6d3d-4802-99e5-c3945f08ba39",
+            "rightsStatus": "approved",
+            "sha256": "c2c260b137e98fa5928d2700a62a00b8a2fb6e2fcec58906da4452f17549b0ab",
+            "url": "assets/152dfc32-6d3d-4802-99e5-c3945f08ba39/voice-c2c260b137e98fa5.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/152dfc32-6d3d-4802-99e5-c3945f08ba39/compatibility-4b7e2eca7791570e.json",
+          "sha256": "a647656e80595647a55f858a80c946af8741d37ca8c084909eed7a8020f1f5a1"
+        }
+      },
+      "id": "152dfc32-6d3d-4802-99e5-c3945f08ba39",
+      "image": null,
+      "name": "女性 市民3",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 334124,
+        "sha256": "f69f1928f7c6f9099492fc78a1dcd9ec2dc03d5daa9aa8b87a6135299a8c20c4"
+      },
+      "referenceWav": "assets/152dfc32-6d3d-4802-99e5-c3945f08ba39/preview-f69f1928f7c6f909.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "20代～40代",
+        "gender_impression": "feminine",
+        "voice_features": "優しい話し方、時々悪戯っぽい声になる",
+        "voice_role": "同僚、旅の仲間、悪戯好き"
+      },
+      "description": "優しい話し方、時々悪戯っぽい声になる",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 11740,
+            "catalogID": "1ce7e9e1-3a82-41a6-97c1-8c87639ef5f0",
+            "includesReferenceWav": false,
+            "internalVoiceID": "1ce7e9e1-3a82-41a6-97c1-8c87639ef5f0",
+            "rightsStatus": "approved",
+            "sha256": "bcc624334b19128e7c32ddf7c7c1cfbe1123b58ef54441b7880bf83c23d62439",
+            "url": "assets/1ce7e9e1-3a82-41a6-97c1-8c87639ef5f0/voice-bcc624334b19128e.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/1ce7e9e1-3a82-41a6-97c1-8c87639ef5f0/compatibility-4b7e2eca7791570e.json",
+          "sha256": "d6b1ef18be2e535f6c6983924633941eefef2594cf36bed8576e3e2997bdd9df"
+        }
+      },
+      "id": "1ce7e9e1-3a82-41a6-97c1-8c87639ef5f0",
+      "image": null,
+      "name": "女性 同僚3",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 307244,
+        "sha256": "40398ada3aff872bd4eab5b49f7eccc9e85127a24dab76fcf2e9f80e0a29b8f9"
+      },
+      "referenceWav": "assets/1ce7e9e1-3a82-41a6-97c1-8c87639ef5f0/preview-40398ada3aff872b.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "子供、4歳～15歳程度",
+        "gender_impression": "masculine",
+        "voice_features": "少し舌足らずな声、低い声で落ち着いて話す",
+        "voice_role": "子供、秀才"
+      },
+      "description": "少し舌足らずな声、低い声で落ち着いて話す",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 12655,
+            "catalogID": "202a1182-4960-4a21-8e91-3e1cbb422fda",
+            "includesReferenceWav": false,
+            "internalVoiceID": "202a1182-4960-4a21-8e91-3e1cbb422fda",
+            "rightsStatus": "approved",
+            "sha256": "4a1a65ae96fe11c193bdff67bd82c29f5bc10b9f2a1a021f1b20c2cade97084d",
+            "url": "assets/202a1182-4960-4a21-8e91-3e1cbb422fda/voice-4a1a65ae96fe11c1.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/202a1182-4960-4a21-8e91-3e1cbb422fda/compatibility-4b7e2eca7791570e.json",
+          "sha256": "0ec73ed386918cc839dd54653fdca49c40b86751d2a5e63bea4a703580c16c6e"
+        }
+      },
+      "id": "202a1182-4960-4a21-8e91-3e1cbb422fda",
+      "image": null,
+      "name": "男性 子供1 落ち着いてる",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "ことせかい「説明から声を作る」"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 668204,
+        "sha256": "fd30bbd4b2bdb0554b7b519edf91c9cd56a8772a38c5208ecedb1ce127c2f4fa"
+      },
+      "referenceWav": "assets/202a1182-4960-4a21-8e91-3e1cbb422fda/preview-fd30bbd4b2bdb055.wav",
+      "simpleIcon": {
+        "value": "📥"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "子供、幼児",
+        "gender_impression": "feminine",
+        "voice_features": "少し舌足らずな話し方、高い声",
+        "voice_role": "幼児、子供、無垢"
+      },
+      "description": "少し舌足らずな話し方、高い声",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 11873,
+            "catalogID": "20343ecf-a3d2-4248-a566-5f1dd58df834",
+            "includesReferenceWav": false,
+            "internalVoiceID": "20343ecf-a3d2-4248-a566-5f1dd58df834",
+            "rightsStatus": "approved",
+            "sha256": "3770d9111cbc2b44945183cc335c3382d6499ca5a1f85b19b2c769013645f33f",
+            "url": "assets/20343ecf-a3d2-4248-a566-5f1dd58df834/voice-3770d9111cbc2b44.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/20343ecf-a3d2-4248-a566-5f1dd58df834/compatibility-4b7e2eca7791570e.json",
+          "sha256": "bf0bf636e6ba2b0acaa218bc718579b992d0853667bdb2fc8f04db1584949b1e"
+        }
+      },
+      "id": "20343ecf-a3d2-4248-a566-5f1dd58df834",
+      "image": null,
+      "name": "女性 幼女1",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "ことせかい「説明から声を作る」"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 622124,
+        "sha256": "77d98c0c1e432f6f851f51e5358dc06178ad800e2ea19c5f56483cbba0692548"
+      },
+      "referenceWav": "assets/20343ecf-a3d2-4248-a566-5f1dd58df834/preview-77d98c0c1e432f6f.wav",
+      "simpleIcon": {
+        "value": "📥"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "10代～40代",
+        "gender_impression": "feminine",
+        "voice_features": "少しゆっくり話す",
+        "voice_role": "市民、同僚"
+      },
+      "description": "鼻にかかった感じの声",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 11745,
+            "catalogID": "20a044fa-353d-424e-91b9-7ff729fe3706",
+            "includesReferenceWav": false,
+            "internalVoiceID": "20a044fa-353d-424e-91b9-7ff729fe3706",
+            "rightsStatus": "approved",
+            "sha256": "02947ef62fb61f4813408328364b3a7eb1ba070c6b81bea479796b5fb9ebabca",
+            "url": "assets/20a044fa-353d-424e-91b9-7ff729fe3706/voice-02947ef62fb61f48.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/20a044fa-353d-424e-91b9-7ff729fe3706/compatibility-4b7e2eca7791570e.json",
+          "sha256": "d44cada53618a95283e9a8cebdfd846a735ce4d0dd956467fd6062fa0dfc5f07"
+        }
+      },
+      "id": "20a044fa-353d-424e-91b9-7ff729fe3706",
+      "image": null,
+      "name": "女性 市民8",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 307244,
+        "sha256": "e77e81ecfeea1091376e9174a953ff2fe669176ca600e4e848d46368bb1e81c7"
+      },
+      "referenceWav": "assets/20a044fa-353d-424e-91b9-7ff729fe3706/preview-e77e81ecfeea1091.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "20代～40代",
+        "gender_impression": "masculine",
+        "voice_features": "優しい声、慈しみ深く話す",
+        "voice_role": "二枚目、王子、プレイボーイ"
+      },
+      "description": "優しい声、慈しみ深く話す",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 12383,
+            "catalogID": "2a56f9b0-04a4-4cb8-b8f4-901e5d6fe6b2",
+            "includesReferenceWav": false,
+            "internalVoiceID": "2a56f9b0-04a4-4cb8-b8f4-901e5d6fe6b2",
+            "rightsStatus": "approved",
+            "sha256": "655dcf9e41caf6ddf0899bbbedeecd79f0201354b033324315e73a9bf2f2dbc2",
+            "url": "assets/2a56f9b0-04a4-4cb8-b8f4-901e5d6fe6b2/voice-655dcf9e41caf6dd.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/2a56f9b0-04a4-4cb8-b8f4-901e5d6fe6b2/compatibility-4b7e2eca7791570e.json",
+          "sha256": "cc8ed80606601008f195a14a8b4c9ad797f77f8d047e3af962f79ba67d3aa24e"
+        }
+      },
+      "id": "2a56f9b0-04a4-4cb8-b8f4-901e5d6fe6b2",
+      "image": null,
+      "name": "男性 二枚目2",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 326444,
+        "sha256": "138579ab657b3eb9fc146df9f471bfdfa498ea8257f27a62542e698bfad4db7a"
+      },
+      "referenceWav": "assets/2a56f9b0-04a4-4cb8-b8f4-901e5d6fe6b2/preview-138579ab657b3eb9.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "10代",
+        "gender_impression": "feminine",
+        "voice_features": "元気のよい話し方",
+        "voice_role": "町や村の子供"
+      },
+      "description": "元気のよい話し方",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 5852,
+            "catalogID": "30d5755c-e211-4d2f-a47e-9ee94524fdde",
+            "includesReferenceWav": false,
+            "internalVoiceID": "30d5755c-e211-4d2f-a47e-9ee94524fdde",
+            "rightsStatus": "approved",
+            "sha256": "8fe85ac4a8ac7a8b7402dd5958e6509369ecaa9db56f10ac143e13b1fdc0381a",
+            "url": "assets/30d5755c-e211-4d2f-a47e-9ee94524fdde/voice-8fe85ac4a8ac7a8b.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/30d5755c-e211-4d2f-a47e-9ee94524fdde/compatibility-4b7e2eca7791570e.json",
+          "sha256": "72deb72c8e0bb143898cc5cc854bc957a2b3b60438651e780ed967411f9cf2a0"
+        }
+      },
+      "id": "30d5755c-e211-4d2f-a47e-9ee94524fdde",
+      "image": null,
+      "name": "女性 子供3",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 130604,
+        "sha256": "89f4ab48b9a0e65ed7ff173d1bdadf89b7b3a90fb51e522b0da40e4d3b7d4a0d"
+      },
+      "referenceWav": "assets/30d5755c-e211-4d2f-a47e-9ee94524fdde/preview-89f4ab48b9a0e65e.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "10代～50代",
+        "gender_impression": "feminine",
+        "voice_features": "自分の行いに迷いがない",
+        "voice_role": "上司、市民、上役、自信を持っている"
+      },
+      "description": "自信をもって話す",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 8673,
+            "catalogID": "38225fdc-4701-4ffc-a1ea-bf0aa4e8f28c",
+            "includesReferenceWav": false,
+            "internalVoiceID": "38225fdc-4701-4ffc-a1ea-bf0aa4e8f28c",
+            "rightsStatus": "approved",
+            "sha256": "dc06c70bb6028d1cd5fe9799e35d9d541142f6b5c9ca826cb28270ec8df028a4",
+            "url": "assets/38225fdc-4701-4ffc-a1ea-bf0aa4e8f28c/voice-dc06c70bb6028d1c.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/38225fdc-4701-4ffc-a1ea-bf0aa4e8f28c/compatibility-4b7e2eca7791570e.json",
+          "sha256": "aaff973b910bbb07817fe80f4c727d0ec336e0d29c184e6307f0334d32855300"
+        }
+      },
+      "id": "38225fdc-4701-4ffc-a1ea-bf0aa4e8f28c",
+      "image": null,
+      "name": "女性 上司3",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 215084,
+        "sha256": "c006353c2deaab25022286aaaa937124ddb560fe80ef1c62e54d5c864d1c28f1"
+      },
+      "referenceWav": "assets/38225fdc-4701-4ffc-a1ea-bf0aa4e8f28c/preview-c006353c2deaab25.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "20代～50代",
+        "gender_impression": "masculine",
+        "voice_features": "裏がありそうな声、少ししわがれた声",
+        "voice_role": "皮肉屋、相棒、策士"
+      },
+      "description": "裏がありそうな声、少ししわがれた声",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 11876,
+            "catalogID": "3a51d98c-4849-4c7b-98d6-a48a8377fb6f",
+            "includesReferenceWav": false,
+            "internalVoiceID": "3a51d98c-4849-4c7b-98d6-a48a8377fb6f",
+            "rightsStatus": "approved",
+            "sha256": "ed239ccb5e613975b4abbb02dec5a4d9badd8b6e32fd951b1692c20ebfe3d658",
+            "url": "assets/3a51d98c-4849-4c7b-98d6-a48a8377fb6f/voice-ed239ccb5e613975.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/3a51d98c-4849-4c7b-98d6-a48a8377fb6f/compatibility-4b7e2eca7791570e.json",
+          "sha256": "ce2e60c767af8937b495e6805031d865700d72258d6a22f0c66ab0169eddd51c"
+        }
+      },
+      "id": "3a51d98c-4849-4c7b-98d6-a48a8377fb6f",
+      "image": null,
+      "name": "男性 腹黒系1",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "ことせかい「説明から声を作る」"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 622124,
+        "sha256": "b196297612e44cf89345d5b3cc6c5171e9b840cee3f15fb80628ecfd10eadc96"
+      },
+      "referenceWav": "assets/3a51d98c-4849-4c7b-98d6-a48a8377fb6f/preview-b196297612e44cf8.wav",
+      "simpleIcon": {
+        "value": "📥"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "20代～40代",
+        "gender_impression": "masculine",
+        "voice_features": "優しい声、相手を気遣う話し方",
+        "voice_role": "二枚目、王子、プレイボーイ"
+      },
+      "description": "優しい声、相手を気遣う話し方",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 8036,
+            "catalogID": "3aa3b402-f885-40ab-bd8a-5ea1860ef12b",
+            "includesReferenceWav": false,
+            "internalVoiceID": "3aa3b402-f885-40ab-bd8a-5ea1860ef12b",
+            "rightsStatus": "approved",
+            "sha256": "1ec4c797e21e39f5871a6d0afb53600153f591ce9b749f3b2d21a646b57a715a",
+            "url": "assets/3aa3b402-f885-40ab-bd8a-5ea1860ef12b/voice-1ec4c797e21e39f5.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/3aa3b402-f885-40ab-bd8a-5ea1860ef12b/compatibility-4b7e2eca7791570e.json",
+          "sha256": "cca624974f43ff1b8681744f12fe25c6fbd3d07c14a2fee690d8b0085248c80b"
+        }
+      },
+      "id": "3aa3b402-f885-40ab-bd8a-5ea1860ef12b",
+      "image": null,
+      "name": "男性 二枚目1",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "ことせかい「説明から声を作る」"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 391724,
+        "sha256": "9ae93351ed5c76a3728021e121d4df9528d81a97a61d8f35436bde8d63f798d7"
+      },
+      "referenceWav": "assets/3aa3b402-f885-40ab-bd8a-5ea1860ef12b/preview-9ae93351ed5c76a3.wav",
+      "simpleIcon": {
+        "value": "📥"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "",
+        "gender_impression": "masculine",
+        "voice_features": "一定の抑揚で話す、聞き取りやすい",
+        "voice_role": "ナレーター、地の文"
+      },
+      "description": "一定の抑揚で話す、聞き取りやすい",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 12650,
+            "catalogID": "3e7d03ee-22ac-4821-8182-51892ee01546",
+            "includesReferenceWav": false,
+            "internalVoiceID": "3e7d03ee-22ac-4821-8182-51892ee01546",
+            "rightsStatus": "approved",
+            "sha256": "7969ffaae613d09bdb9bd35e686c7f7dc7e4e507fccfc4e557966556ffd32696",
+            "url": "assets/3e7d03ee-22ac-4821-8182-51892ee01546/voice-7969ffaae613d09b.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/3e7d03ee-22ac-4821-8182-51892ee01546/compatibility-4b7e2eca7791570e.json",
+          "sha256": "616c7413e66592d51f995cfdc94cdcba330c04d8feb2ba0a65b5f3957edb30a1"
+        }
+      },
+      "id": "3e7d03ee-22ac-4821-8182-51892ee01546",
+      "image": null,
+      "name": "男性 ナレーター1",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 334124,
+        "sha256": "0d04406a3fb328b1fc3081136d4afde3ad73a0d0dac332f44b69176e62fb9966"
+      },
+      "referenceWav": "assets/3e7d03ee-22ac-4821-8182-51892ee01546/preview-0d04406a3fb328b1.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "中年、壮年",
+        "gender_impression": "masculine",
+        "voice_features": "重みのある声、威厳のある話し方",
+        "voice_role": "司令官、高級官僚、司祭、国王、重鎮"
+      },
+      "description": "重みのある声、威厳のある話し方",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 18273,
+            "catalogID": "4088f690-1759-4b0a-9674-48764887c286",
+            "includesReferenceWav": false,
+            "internalVoiceID": "4088f690-1759-4b0a-9674-48764887c286",
+            "rightsStatus": "approved",
+            "sha256": "8ac6e88e9111dfd2ab0799df0d3784781f40d4a33f9145c546910b42fb38de9d",
+            "url": "assets/4088f690-1759-4b0a-9674-48764887c286/voice-8ac6e88e9111dfd2.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/4088f690-1759-4b0a-9674-48764887c286/compatibility-4b7e2eca7791570e.json",
+          "sha256": "cf081143fe85ac896155c017d7971b842206fe847c19c1ebf330c920a9cf039d"
+        }
+      },
+      "id": "4088f690-1759-4b0a-9674-48764887c286",
+      "image": null,
+      "name": "男性 上官1",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "ことせかい「説明から声を作る」"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 1006124,
+        "sha256": "3fab97831ac3a27bc0663c2f302b33edfd9a34993b76b82ff50cadb988d03ed9"
+      },
+      "referenceWav": "assets/4088f690-1759-4b0a-9674-48764887c286/preview-3fab97831ac3a27b.wav",
+      "simpleIcon": {
+        "value": "📥"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "20代～40代",
+        "gender_impression": "feminine",
+        "voice_features": "情感を込めて話す。口を開くとエッチな空気になる",
+        "voice_role": "お色気担当"
+      },
+      "description": "情感を込めて話す。口を開くとエッチな空気になる",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 17779,
+            "catalogID": "45b1f747-84b5-4f11-b315-7f62bfeb5610",
+            "includesReferenceWav": false,
+            "internalVoiceID": "45b1f747-84b5-4f11-b315-7f62bfeb5610",
+            "rightsStatus": "approved",
+            "sha256": "614c8bdc8bfe8c2b9beb592b0879efd2bd34df015543a2a515f452a25859fb14",
+            "url": "assets/45b1f747-84b5-4f11-b315-7f62bfeb5610/voice-614c8bdc8bfe8c2b.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/45b1f747-84b5-4f11-b315-7f62bfeb5610/compatibility-4b7e2eca7791570e.json",
+          "sha256": "c3bc4ac59fedc43ab63f919e3d737768e7dd90d4e2ff71d07f501e8982f6a746"
+        }
+      },
+      "id": "45b1f747-84b5-4f11-b315-7f62bfeb5610",
+      "image": null,
+      "name": "女性 エッチなお姉さん1",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "ことせかい「説明から声を作る」"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 975404,
+        "sha256": "3a552229ffe8c6619ed2c91d31cbfe94d89702c16215f1c7f81b0394df4b5beb"
+      },
+      "referenceWav": "assets/45b1f747-84b5-4f11-b315-7f62bfeb5610/preview-3a552229ffe8c661.wav",
+      "simpleIcon": {
+        "value": "📥"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "20代～50代",
+        "gender_impression": "masculine",
+        "voice_features": "力強く話す",
+        "voice_role": "体育会系、筋肉ダルマ、腕力、力強い"
+      },
+      "description": "力強く話す",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 14556,
+            "catalogID": "4ce93b0b-e4ff-407d-863a-dfd26182e762",
+            "includesReferenceWav": false,
+            "internalVoiceID": "4ce93b0b-e4ff-407d-863a-dfd26182e762",
+            "rightsStatus": "approved",
+            "sha256": "eb3343544cd3d896a581b2724f551cc62ddc41614941070369501ca050f96420",
+            "url": "assets/4ce93b0b-e4ff-407d-863a-dfd26182e762/voice-eb3343544cd3d896.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/4ce93b0b-e4ff-407d-863a-dfd26182e762/compatibility-4b7e2eca7791570e.json",
+          "sha256": "e879b4f1b9017753c3f87602a04f625384ba18686ea4e6df96697d4ff5e114bb"
+        }
+      },
+      "id": "4ce93b0b-e4ff-407d-863a-dfd26182e762",
+      "image": null,
+      "name": "男性 兵士4",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 391724,
+        "sha256": "3abed40b937745b78b99d0cdee3abd51d941d23cb14cc880df8cb572581de930"
+      },
+      "referenceWav": "assets/4ce93b0b-e4ff-407d-863a-dfd26182e762/preview-3abed40b937745b7.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "10代～40代",
+        "gender_impression": "feminine",
+        "voice_features": "強めの話し方だが、悪気はない",
+        "voice_role": "強気、上司"
+      },
+      "description": "強めの話し方だが、悪気はない",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 11100,
+            "catalogID": "4f12ecd5-b9b9-477f-bff1-ea280b083d22",
+            "includesReferenceWav": false,
+            "internalVoiceID": "4f12ecd5-b9b9-477f-bff1-ea280b083d22",
+            "rightsStatus": "approved",
+            "sha256": "1ab94f0af4f7da4fc1755cc97afc1860901d122c072e1723ca95cd0b2a1171ba",
+            "url": "assets/4f12ecd5-b9b9-477f-bff1-ea280b083d22/voice-1ab94f0af4f7da4f.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/4f12ecd5-b9b9-477f-bff1-ea280b083d22/compatibility-4b7e2eca7791570e.json",
+          "sha256": "e4590c1837ad13e81898c5cc1c5071c2e3ead124ffbed6e8e394ef7b396a767a"
+        }
+      },
+      "id": "4f12ecd5-b9b9-477f-bff1-ea280b083d22",
+      "image": null,
+      "name": "女性 上司2",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 288044,
+        "sha256": "1c3e38aadb79113c82b40366ab6b515bd39b784af3a86cf8b3997e18b322bd0f"
+      },
+      "referenceWav": "assets/4f12ecd5-b9b9-477f-bff1-ea280b083d22/preview-1c3e38aadb79113c.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "10代～30代",
+        "gender_impression": "feminine",
+        "voice_features": "優しい話し方",
+        "voice_role": "市民、同僚"
+      },
+      "description": "少し距離のある話し方",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 16353,
+            "catalogID": "530fab55-fc40-4bb2-b9ee-f584ab5463ff",
+            "includesReferenceWav": false,
+            "internalVoiceID": "530fab55-fc40-4bb2-b9ee-f584ab5463ff",
+            "rightsStatus": "approved",
+            "sha256": "551cd33243c97dc901a906490bdffbadcc635c466a9dcfc446964d6106d0c6b9",
+            "url": "assets/530fab55-fc40-4bb2-b9ee-f584ab5463ff/voice-551cd33243c97dc9.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/530fab55-fc40-4bb2-b9ee-f584ab5463ff/compatibility-4b7e2eca7791570e.json",
+          "sha256": "4bc471b97a433c578dad1635e980903295b5490242f4fcd00811c0dce1b94a7f"
+        }
+      },
+      "id": "530fab55-fc40-4bb2-b9ee-f584ab5463ff",
+      "image": null,
+      "name": "女性 市民2",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 445484,
+        "sha256": "e153d9c583e0231910863c0780628882e2c0d50e3cbf47582866e6630c0b9491"
+      },
+      "referenceWav": "assets/530fab55-fc40-4bb2-b9ee-f584ab5463ff/preview-e153d9c583e02319.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "10代～30代",
+        "gender_impression": "feminine",
+        "voice_features": "芯の通った声",
+        "voice_role": "町人、気の良い姉御"
+      },
+      "description": "気の良い姉御肌",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 12128,
+            "catalogID": "541959c4-2c71-424c-a2eb-53216a38a963",
+            "includesReferenceWav": false,
+            "internalVoiceID": "541959c4-2c71-424c-a2eb-53216a38a963",
+            "rightsStatus": "approved",
+            "sha256": "c5cd925a3ffa054119f450a4a272a5003e728bdcc1e89057abcafb64af02dd33",
+            "url": "assets/541959c4-2c71-424c-a2eb-53216a38a963/voice-c5cd925a3ffa0541.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/541959c4-2c71-424c-a2eb-53216a38a963/compatibility-4b7e2eca7791570e.json",
+          "sha256": "74a8889b5e3f06d18c68ba4adde0429831405c600ff6d161d767bcb64be8ea78"
+        }
+      },
+      "id": "541959c4-2c71-424c-a2eb-53216a38a963",
+      "image": null,
+      "name": "女性 市民4",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 318764,
+        "sha256": "21851ac44b86b55b7902815371413f40026462dc513b7c987e6b696e7d54f31a"
+      },
+      "referenceWav": "assets/541959c4-2c71-424c-a2eb-53216a38a963/preview-21851ac44b86b55b.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "30代～50代",
+        "gender_impression": "masculine",
+        "voice_features": "重みのある声、威厳のある話し方",
+        "voice_role": "司令官、高級官僚、司祭、国王、重鎮"
+      },
+      "description": "若干若い上官",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 13151,
+            "catalogID": "5730dd4c-4768-4ee7-ab7c-faf9119256f6",
+            "includesReferenceWav": false,
+            "internalVoiceID": "5730dd4c-4768-4ee7-ab7c-faf9119256f6",
+            "rightsStatus": "approved",
+            "sha256": "ba290b6d382ec5a5957da73e3893db0e2a2bd51fadf216ba204a5daef8726e2f",
+            "url": "assets/5730dd4c-4768-4ee7-ab7c-faf9119256f6/voice-ba290b6d382ec5a5.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/5730dd4c-4768-4ee7-ab7c-faf9119256f6/compatibility-4b7e2eca7791570e.json",
+          "sha256": "2f4a43bd4ca55247b1890e9464b6a61af604089840eee7bf639db49dc8af9b68"
+        }
+      },
+      "id": "5730dd4c-4768-4ee7-ab7c-faf9119256f6",
+      "image": null,
+      "name": "男性 上官3",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 349484,
+        "sha256": "353f8d891d7e9cbd92d402e8947e607cfd6d077e2de189b5a68c6ace4f87ec81"
+      },
+      "referenceWav": "assets/5730dd4c-4768-4ee7-ab7c-faf9119256f6/preview-353f8d891d7e9cbd.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "50代～100代",
+        "gender_impression": "feminine",
+        "voice_features": "低めの声、少ししわがれている",
+        "voice_role": "おばあちゃん"
+      },
+      "description": "低めの声、少ししわがれている",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 10844,
+            "catalogID": "59cbc335-c3f6-48e5-acaf-74081d643096",
+            "includesReferenceWav": false,
+            "internalVoiceID": "59cbc335-c3f6-48e5-acaf-74081d643096",
+            "rightsStatus": "approved",
+            "sha256": "a43ecb64c55799721721432e630c1777fbdf8e050bfdba514823da870e259475",
+            "url": "assets/59cbc335-c3f6-48e5-acaf-74081d643096/voice-a43ecb64c5579972.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/59cbc335-c3f6-48e5-acaf-74081d643096/compatibility-4b7e2eca7791570e.json",
+          "sha256": "3d6c44c8c0863367d21e2c95e50438e50f1e6fb55e934ededa59a40c24aa9f25"
+        }
+      },
+      "id": "59cbc335-c3f6-48e5-acaf-74081d643096",
+      "image": null,
+      "name": "女性 高齢2",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 280364,
+        "sha256": "14ad075190f3b79e0b67a1189538839777e7c57786d6b644c94e1ad9c4a4dbcd"
+      },
+      "referenceWav": "assets/59cbc335-c3f6-48e5-acaf-74081d643096/preview-14ad075190f3b79e.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "20代～40代",
+        "gender_impression": "masculine",
+        "voice_features": "少し高圧的な話し方、高めの声",
+        "voice_role": "悪役、嫌われ者"
+      },
+      "description": "少し高圧的な話し方、高めの声",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 10471,
+            "catalogID": "5b62f28f-706e-49a6-9fac-fe760109471e",
+            "includesReferenceWav": false,
+            "internalVoiceID": "5b62f28f-706e-49a6-9fac-fe760109471e",
+            "rightsStatus": "approved",
+            "sha256": "8c48decb69cd253fac9164271f0f1e5611060ece99e1328f6c05d8d771263065",
+            "url": "assets/5b62f28f-706e-49a6-9fac-fe760109471e/voice-8c48decb69cd253f.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/5b62f28f-706e-49a6-9fac-fe760109471e/compatibility-4b7e2eca7791570e.json",
+          "sha256": "e70d5de126bcdbf19f2d52be21dd6ce347210e64fa8d6a633864cbad1e3f83ef"
+        }
+      },
+      "id": "5b62f28f-706e-49a6-9fac-fe760109471e",
+      "image": null,
+      "name": "男性 嫌味な男1",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "ことせかい「説明から声を作る」"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 537644,
+        "sha256": "752309d84fa825d27d33bf219d52878e3e4ecd6e5c2b4595b6e09cd964299b83"
+      },
+      "referenceWav": "assets/5b62f28f-706e-49a6-9fac-fe760109471e/preview-752309d84fa825d2.wav",
+      "simpleIcon": {
+        "value": "📥"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "子供、10代、20代",
+        "gender_impression": "feminine",
+        "voice_features": "幼く軽い響き。柔らかく丸い声質。",
+        "voice_role": "幼女、子供、可愛い、愛らしい"
+      },
+      "description": "幼く軽い響き。柔らかく丸い声質。",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 19310,
+            "catalogID": "631316e9-30fa-4d78-9c87-78107408a2ff",
+            "includesReferenceWav": false,
+            "internalVoiceID": "631316e9-30fa-4d78-9c87-78107408a2ff",
+            "rightsStatus": "approved",
+            "sha256": "40bb2745abdd182c6816270d032f9601f24c5d3130f45761505ee616083abeba",
+            "url": "assets/631316e9-30fa-4d78-9c87-78107408a2ff/voice-40bb2745abdd182c.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/631316e9-30fa-4d78-9c87-78107408a2ff/compatibility-4b7e2eca7791570e.json",
+          "sha256": "466ab011de225c8d09fe23d89460ed9cdad210f0ea6a6ddb80b8e431c0dfffcb"
+        }
+      },
+      "id": "631316e9-30fa-4d78-9c87-78107408a2ff",
+      "image": null,
+      "name": "女性 子供1 柔らかい",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 531786,
+        "sha256": "cc552f0a116bbd45554573cc2f3817f4c38557a4933b09c332ab94b909fd314d"
+      },
+      "referenceWav": "assets/631316e9-30fa-4d78-9c87-78107408a2ff/preview-cc552f0a116bbd45.wav",
+      "simpleIcon": {
+        "value": "🧒"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "10代～50代",
+        "gender_impression": "feminine",
+        "voice_features": "力強く話す",
+        "voice_role": "市民、自信を持っている"
+      },
+      "description": "力強く話す",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 9436,
+            "catalogID": "69dd0b33-6ec5-49b4-8848-24155ff34669",
+            "includesReferenceWav": false,
+            "internalVoiceID": "69dd0b33-6ec5-49b4-8848-24155ff34669",
+            "rightsStatus": "approved",
+            "sha256": "831b2051d61dc341288a7e0d884c153ea160c149c45b79b391446bd8c70de3a1",
+            "url": "assets/69dd0b33-6ec5-49b4-8848-24155ff34669/voice-831b2051d61dc341.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/69dd0b33-6ec5-49b4-8848-24155ff34669/compatibility-4b7e2eca7791570e.json",
+          "sha256": "097c97a447765e7428aef8b4d922acc21787ce87fcc4792b377c6e2ec55df585"
+        }
+      },
+      "id": "69dd0b33-6ec5-49b4-8848-24155ff34669",
+      "image": null,
+      "name": "女性 市民6",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 238124,
+        "sha256": "ace832d9e0d201e15c2fe4c04e23180e730d6094bed4ea2141a1f3dd880fc733"
+      },
+      "referenceWav": "assets/69dd0b33-6ec5-49b4-8848-24155ff34669/preview-ace832d9e0d201e1.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "10代～20代",
+        "gender_impression": "feminine",
+        "voice_features": "きつめの口調、甲高い声",
+        "voice_role": "高飛車、高圧的、メスガキ、上から目線"
+      },
+      "description": "高飛車で高圧的な少女。悪ガキの女性版",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 7265,
+            "catalogID": "726be06d-f1cb-4ad0-974a-e877d03c254a",
+            "includesReferenceWav": false,
+            "internalVoiceID": "726be06d-f1cb-4ad0-974a-e877d03c254a",
+            "rightsStatus": "approved",
+            "sha256": "40770ddc72d1c5e2722dfe046885b8a6df18938b874d5416027a0ac52c11220d",
+            "url": "assets/726be06d-f1cb-4ad0-974a-e877d03c254a/voice-40770ddc72d1c5e2.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/726be06d-f1cb-4ad0-974a-e877d03c254a/compatibility-4b7e2eca7791570e.json",
+          "sha256": "376232a4627756b6e16d44028ac19099cefbc696aa1b0195e701fc9337780640"
+        }
+      },
+      "id": "726be06d-f1cb-4ad0-974a-e877d03c254a",
+      "image": null,
+      "name": "女性 悪童1",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "ことせかい「説明から声を作る」"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 345644,
+        "sha256": "80a3bcc18e4afa3dc6a19b2b5f141cfcd2ee38a5765323dd27adaa2d5259da60"
+      },
+      "referenceWav": "assets/726be06d-f1cb-4ad0-974a-e877d03c254a/preview-80a3bcc18e4afa3d.wav",
+      "simpleIcon": {
+        "value": "📥"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "20代～50代",
+        "gender_impression": "masculine",
+        "voice_features": "大げさなポーズとともにゆっくりと話す。",
+        "voice_role": "商人、王様、官僚、営業モードでの対応であり本心はわからない"
+      },
+      "description": "大げさなポーズとともにゆっくりと話す。",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 24701,
+            "catalogID": "730419d0-8164-4f52-99b9-8800f0b869bd",
+            "includesReferenceWav": false,
+            "internalVoiceID": "730419d0-8164-4f52-99b9-8800f0b869bd",
+            "rightsStatus": "approved",
+            "sha256": "7f433a94d865e865ee37f3362b2dee4531d707e6e1f450968e2cec14ed1b3bf7",
+            "url": "assets/730419d0-8164-4f52-99b9-8800f0b869bd/voice-7f433a94d865e865.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/730419d0-8164-4f52-99b9-8800f0b869bd/compatibility-4b7e2eca7791570e.json",
+          "sha256": "d9b2a297ce712ef949b94f5a5587bcd5448181d02b6b7cf7bd758402a0ce310a"
+        }
+      },
+      "id": "730419d0-8164-4f52-99b9-8800f0b869bd",
+      "image": null,
+      "name": "男性 商人1 すり寄ってくる感じ",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 693164,
+        "sha256": "58013916eea848846c5f906cf83e942d148e7e142264c0a9666c25c00c86787f"
+      },
+      "referenceWav": "assets/730419d0-8164-4f52-99b9-8800f0b869bd/preview-58013916eea84884.wav",
+      "simpleIcon": {
+        "value": "👑"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "20代～50代",
+        "gender_impression": "masculine",
+        "voice_features": "裏がありそうな声",
+        "voice_role": "皮肉屋、相棒、策士"
+      },
+      "description": "裏がありそうな声",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 10980,
+            "catalogID": "746269ad-ead3-4c15-bd44-d0411b4fcf00",
+            "includesReferenceWav": false,
+            "internalVoiceID": "746269ad-ead3-4c15-bd44-d0411b4fcf00",
+            "rightsStatus": "approved",
+            "sha256": "984173a907b46c158f517bb4b22f9d54809f3cc5bcdca3ff1cc1cbfa94c65afc",
+            "url": "assets/746269ad-ead3-4c15-bd44-d0411b4fcf00/voice-984173a907b46c15.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/746269ad-ead3-4c15-bd44-d0411b4fcf00/compatibility-4b7e2eca7791570e.json",
+          "sha256": "f343598f143f648fac731bcedac203886a1c26cb55c50eaa442401504637b3c6"
+        }
+      },
+      "id": "746269ad-ead3-4c15-bd44-d0411b4fcf00",
+      "image": null,
+      "name": "男性 腹黒系2",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 284204,
+        "sha256": "f0b0ce1665e7b23aa9c754e4c4516e3372f4a33c4728e9a3a9988ffe533bd910"
+      },
+      "referenceWav": "assets/746269ad-ead3-4c15-bd44-d0411b4fcf00/preview-f0b0ce1665e7b23a.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "青年、20代",
+        "gender_impression": "masculine",
+        "voice_features": "威勢の良い話し方。元気に話している印象。やや早めの速度で話す。",
+        "voice_role": ""
+      },
+      "description": "威勢の良い話し方。元気に話している印象。やや早めの速度で話す。",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 18026,
+            "catalogID": "82980b33-3096-47c2-9093-ce2d59aa6840",
+            "includesReferenceWav": false,
+            "internalVoiceID": "82980b33-3096-47c2-9093-ce2d59aa6840",
+            "rightsStatus": "approved",
+            "sha256": "9dda005d41427ae18cc44b5e2f2b0fbe79c2c3985d2f1f163468a02fc45e0032",
+            "url": "assets/82980b33-3096-47c2-9093-ce2d59aa6840/voice-9dda005d41427ae1.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/82980b33-3096-47c2-9093-ce2d59aa6840/compatibility-4b7e2eca7791570e.json",
+          "sha256": "72dab7c84ae2fca9288746308160d2eb285b1b6dea718b85107c0e10b1151874"
+        }
+      },
+      "id": "82980b33-3096-47c2-9093-ce2d59aa6840",
+      "image": null,
+      "name": "男性 威勢が良い1",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "ことせかい「説明から声を作る」"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 990764,
+        "sha256": "c77f6fcc3bb5177e4f69e78b3b37ba6631d1877e439c9932949cf87cd529c4db"
+      },
+      "referenceWav": "assets/82980b33-3096-47c2-9093-ce2d59aa6840/preview-c77f6fcc3bb5177e.wav",
+      "simpleIcon": {
+        "value": "📥"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "子供、10代",
+        "gender_impression": "feminine",
+        "voice_features": "高めの声",
+        "voice_role": "のじゃロリ、勝気"
+      },
+      "description": "高めの声",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 9180,
+            "catalogID": "82b94b6c-8e96-417e-b1f2-6aaebda13e30",
+            "includesReferenceWav": false,
+            "internalVoiceID": "82b94b6c-8e96-417e-b1f2-6aaebda13e30",
+            "rightsStatus": "approved",
+            "sha256": "97cd734f62972430b086dcd59ac1b6274933aebc8e460279474f1b429274d88a",
+            "url": "assets/82b94b6c-8e96-417e-b1f2-6aaebda13e30/voice-97cd734f62972430.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/82b94b6c-8e96-417e-b1f2-6aaebda13e30/compatibility-4b7e2eca7791570e.json",
+          "sha256": "3188657c3235e9261816cf19335e85344ba9fde62330a58d809b4f80b98c7c87"
+        }
+      },
+      "id": "82b94b6c-8e96-417e-b1f2-6aaebda13e30",
+      "image": null,
+      "name": "女性 幼女2",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 230444,
+        "sha256": "44e8d13463d387b6fde33fe282be18e7137f8fd19a3f80fc1a31615ee9762588"
+      },
+      "referenceWav": "assets/82b94b6c-8e96-417e-b1f2-6aaebda13e30/preview-44e8d13463d387b6.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "60代～100代",
+        "gender_impression": "feminine",
+        "voice_features": "高齢者、すこししわがれた声",
+        "voice_role": "高齢、おばあちゃん"
+      },
+      "description": "高齢者、すこししわがれた声",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 8417,
+            "catalogID": "839c7900-86d9-4877-b194-404e0395601a",
+            "includesReferenceWav": false,
+            "internalVoiceID": "839c7900-86d9-4877-b194-404e0395601a",
+            "rightsStatus": "approved",
+            "sha256": "3c632b3006f3638b2377f597f877b6702be03d3d577cfe9339e6a4acd92ec0ae",
+            "url": "assets/839c7900-86d9-4877-b194-404e0395601a/voice-3c632b3006f3638b.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/839c7900-86d9-4877-b194-404e0395601a/compatibility-4b7e2eca7791570e.json",
+          "sha256": "39fbf5693cfb18af33fb895bc57f7b6a2e6034d7737b8c1f4758f83171790559"
+        }
+      },
+      "id": "839c7900-86d9-4877-b194-404e0395601a",
+      "image": null,
+      "name": "女性 高齢1",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 207404,
+        "sha256": "04dec34da3f0ea60cdbfaf0eb15a071f185b4c1729548e6a6af0699cfe8c8b35"
+      },
+      "referenceWav": "assets/839c7900-86d9-4877-b194-404e0395601a/preview-04dec34da3f0ea60.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "30代～70代",
+        "gender_impression": "masculine",
+        "voice_features": "柔らかい話し方",
+        "voice_role": "初老、落ち着いた人物、店の店主、柔和"
+      },
+      "description": "柔らかい話し方",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 12129,
+            "catalogID": "8a6cead9-b22c-492f-ae4a-31441d769d76",
+            "includesReferenceWav": false,
+            "internalVoiceID": "8a6cead9-b22c-492f-ae4a-31441d769d76",
+            "rightsStatus": "approved",
+            "sha256": "47a9a0088b0e5385169fb65dcdbcb97195d93bba892e5194f2b43f89782f32ec",
+            "url": "assets/8a6cead9-b22c-492f-ae4a-31441d769d76/voice-47a9a0088b0e5385.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/8a6cead9-b22c-492f-ae4a-31441d769d76/compatibility-4b7e2eca7791570e.json",
+          "sha256": "46250d619d3347572f9a3e91201b5a9b392ba674d52f682cebf6dceb51f22dee"
+        }
+      },
+      "id": "8a6cead9-b22c-492f-ae4a-31441d769d76",
+      "image": null,
+      "name": "男性 初老2",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 318764,
+        "sha256": "c0809ce2228c3a3c147eb6240a37d987e5ee0832d4bafb19c22a885860e2f7af"
+      },
+      "referenceWav": "assets/8a6cead9-b22c-492f-ae4a-31441d769d76/preview-c0809ce2228c3a3c.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "高齢、おじいさん",
+        "gender_impression": "masculine",
+        "voice_features": "ゆっくりと噛みしめながら話す。声は少ししわがれている。低めの声",
+        "voice_role": "おじいさん、長老"
+      },
+      "description": "ゆっくりと噛みしめながら話す。声は少ししわがれている。低めの声",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 14684,
+            "catalogID": "94cc1179-9a82-4702-a86a-565107547d52",
+            "includesReferenceWav": false,
+            "internalVoiceID": "94cc1179-9a82-4702-a86a-565107547d52",
+            "rightsStatus": "approved",
+            "sha256": "24a1f4745832bea0ad5f2620200da9a33962bb1e9eaf986c0c95cc19248f5daf",
+            "url": "assets/94cc1179-9a82-4702-a86a-565107547d52/voice-24a1f4745832bea0.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/94cc1179-9a82-4702-a86a-565107547d52/compatibility-4b7e2eca7791570e.json",
+          "sha256": "0e387b262558ab0b08f50c230d6d490578c11f5d5b7855fe6acb90e39feae5d2"
+        }
+      },
+      "id": "94cc1179-9a82-4702-a86a-565107547d52",
+      "image": null,
+      "name": "男性 老人2",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "ことせかい「説明から声を作る」"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 791084,
+        "sha256": "d4cd07d7cbb38dad0db558f91ddbeb9300fde58521d2b8a5434343595b688caa"
+      },
+      "referenceWav": "assets/94cc1179-9a82-4702-a86a-565107547d52/preview-d4cd07d7cbb38dad.wav",
+      "simpleIcon": {
+        "value": "📥"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "20代～50代",
+        "gender_impression": "masculine",
+        "voice_features": "力強く話す",
+        "voice_role": "体育会系、筋肉ダルマ、腕力、力強い、兵士、兵隊、警官"
+      },
+      "description": "力強く話す",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 13921,
+            "catalogID": "9728c107-a3e7-42b6-9690-58e0135642b1",
+            "includesReferenceWav": false,
+            "internalVoiceID": "9728c107-a3e7-42b6-9690-58e0135642b1",
+            "rightsStatus": "approved",
+            "sha256": "ceb1623f238ad6fd279428f4549f93008391187409af668a9605bc0dc332da40",
+            "url": "assets/9728c107-a3e7-42b6-9690-58e0135642b1/voice-ceb1623f238ad6fd.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/9728c107-a3e7-42b6-9690-58e0135642b1/compatibility-4b7e2eca7791570e.json",
+          "sha256": "ad27b831ce8e905fb14368700827767e725223a8bfabe2edf9c7c56eb1508f9d"
+        }
+      },
+      "id": "9728c107-a3e7-42b6-9690-58e0135642b1",
+      "image": null,
+      "name": "男性 兵士1",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 372524,
+        "sha256": "4ad1d527bd3eb9fe5aa4f560a59c430df4dc2ba153d0a0dd04dff849f9869bef"
+      },
+      "referenceWav": "assets/9728c107-a3e7-42b6-9690-58e0135642b1/preview-4ad1d527bd3eb9fe.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "10代～40代",
+        "gender_impression": "feminine",
+        "voice_features": "突っかかるような話し方、気を張っている",
+        "voice_role": "強気、負けん気、ライバル"
+      },
+      "description": "突っかかるような話し方、気を張っている",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 11874,
+            "catalogID": "9d48545b-b184-462c-ab4c-9f44a6c7c954",
+            "includesReferenceWav": false,
+            "internalVoiceID": "9d48545b-b184-462c-ab4c-9f44a6c7c954",
+            "rightsStatus": "approved",
+            "sha256": "6633a8a333a3ae1ac1aa16b84a597f54fb5313fc3fed70be42992f51eb8c42c7",
+            "url": "assets/9d48545b-b184-462c-ab4c-9f44a6c7c954/voice-6633a8a333a3ae1a.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/9d48545b-b184-462c-ab4c-9f44a6c7c954/compatibility-4b7e2eca7791570e.json",
+          "sha256": "1e463581c719a24f16a4891e1563aea3778b092e395328cf4b798739c650589d"
+        }
+      },
+      "id": "9d48545b-b184-462c-ab4c-9f44a6c7c954",
+      "image": null,
+      "name": "女性 気が強い2",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 311084,
+        "sha256": "155b43c00d731cd19c033b8ac8fe815bdc4c5b4d425f4ef4f27c1a9f2ae6206a"
+      },
+      "referenceWav": "assets/9d48545b-b184-462c-ab4c-9f44a6c7c954/preview-155b43c00d731cd1.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "",
+        "gender_impression": "feminine",
+        "voice_features": "",
+        "voice_role": "悪戯っ子、生意気"
+      },
+      "description": "少しキツめな話し方、思いやりはありそう",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 15348,
+            "catalogID": "a72eed22-ed38-40e6-90e9-a36b64369169",
+            "includesReferenceWav": false,
+            "internalVoiceID": "a72eed22-ed38-40e6-90e9-a36b64369169",
+            "rightsStatus": "approved",
+            "sha256": "a83014f5c58ead75a0160ee893d03fbabed79ff7dd1308b5a27ad07a51747b30",
+            "url": "assets/a72eed22-ed38-40e6-90e9-a36b64369169/voice-a83014f5c58ead75.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/a72eed22-ed38-40e6-90e9-a36b64369169/compatibility-4b7e2eca7791570e.json",
+          "sha256": "5a505cb75944ddd42eea30ffc56973337433cfe4a681bbe5d2ba31babc4a5628"
+        }
+      },
+      "id": "a72eed22-ed38-40e6-90e9-a36b64369169",
+      "image": null,
+      "name": "女性 子供4 はねっかえり",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 412626,
+        "sha256": "e1204fa1c021ee8179c7802247590aa1074ffc30431398db0dc1837eb043b401"
+      },
+      "referenceWav": "assets/a72eed22-ed38-40e6-90e9-a36b64369169/preview-e1204fa1c021ee81.wav",
+      "simpleIcon": {
+        "value": "🧒"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "10代～40代",
+        "gender_impression": "feminine",
+        "voice_features": "印象的な声",
+        "voice_role": "市民、強気、愛嬌のある"
+      },
+      "description": "お姉さん？",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 13793,
+            "catalogID": "a8d58493-7de8-45cd-9159-cdc9c1924ef1",
+            "includesReferenceWav": false,
+            "internalVoiceID": "a8d58493-7de8-45cd-9159-cdc9c1924ef1",
+            "rightsStatus": "approved",
+            "sha256": "4c9b15d567a403bcafd1e961ac38f5d1ff7777d10c62d5850b82f062f1f7f4a7",
+            "url": "assets/a8d58493-7de8-45cd-9159-cdc9c1924ef1/voice-4c9b15d567a403bc.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/a8d58493-7de8-45cd-9159-cdc9c1924ef1/compatibility-4b7e2eca7791570e.json",
+          "sha256": "4ed7434453a9bbcfab639ff7638f2a9da1b6db968aa2cb2b2767f838011d7eef"
+        }
+      },
+      "id": "a8d58493-7de8-45cd-9159-cdc9c1924ef1",
+      "image": null,
+      "name": "女性 市民5",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 368684,
+        "sha256": "8b976b41f398bca2113b0d44c3566853dd5482e177d2bd9c08134d8644b699d2"
+      },
+      "referenceWav": "assets/a8d58493-7de8-45cd-9159-cdc9c1924ef1/preview-8b976b41f398bca2.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "高齢、おじいさん",
+        "gender_impression": "masculine",
+        "voice_features": "高めの声",
+        "voice_role": "老人、老害"
+      },
+      "description": "高めの声",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 13677,
+            "catalogID": "af0a9275-116c-4eb1-bad2-c8fec97b82a6",
+            "includesReferenceWav": false,
+            "internalVoiceID": "af0a9275-116c-4eb1-bad2-c8fec97b82a6",
+            "rightsStatus": "approved",
+            "sha256": "42fb87dc2fbf55632dc5f11aaa860ea74b3b9438ad2236c236317d2d4d310de3",
+            "url": "assets/af0a9275-116c-4eb1-bad2-c8fec97b82a6/voice-42fb87dc2fbf5563.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/af0a9275-116c-4eb1-bad2-c8fec97b82a6/compatibility-4b7e2eca7791570e.json",
+          "sha256": "6b2ddfd8e8cba6ce3a4ac446faecff5f9390a643b53ed28a46a7df07ccc25828"
+        }
+      },
+      "id": "af0a9275-116c-4eb1-bad2-c8fec97b82a6",
+      "image": null,
+      "name": "男性 老人1 高めの声",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "ことせかい「説明から声を作る」"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 729644,
+        "sha256": "9e4017fcbbd0f3e1f6b83f79ec089e45d289e1253bf55f54a1906da7ef98f2ec"
+      },
+      "referenceWav": "assets/af0a9275-116c-4eb1-bad2-c8fec97b82a6/preview-9e4017fcbbd0f3e1.wav",
+      "simpleIcon": {
+        "value": "📥"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "10代～40代",
+        "gender_impression": "feminine",
+        "voice_features": "芯のある話し方",
+        "voice_role": "市民、同僚"
+      },
+      "description": "優しめ",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 11233,
+            "catalogID": "afba8944-781f-4862-b180-bc600c622df0",
+            "includesReferenceWav": false,
+            "internalVoiceID": "afba8944-781f-4862-b180-bc600c622df0",
+            "rightsStatus": "approved",
+            "sha256": "a8fd70373fa3a7d6936d41c6cce8a72dee4903b2311097fae1b87079c8df8be0",
+            "url": "assets/afba8944-781f-4862-b180-bc600c622df0/voice-a8fd70373fa3a7d6.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/afba8944-781f-4862-b180-bc600c622df0/compatibility-4b7e2eca7791570e.json",
+          "sha256": "1fe4d83a2051ecf0bdf7f2b3c3947296756a6124123301214c901bd99bdcd999"
+        }
+      },
+      "id": "afba8944-781f-4862-b180-bc600c622df0",
+      "image": null,
+      "name": "女性 市民7",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 291884,
+        "sha256": "d059475ba9b50b545e85c7b9ceabcae0a197ece1316daeeef4a13764a9b17848"
+      },
+      "referenceWav": "assets/afba8944-781f-4862-b180-bc600c622df0/preview-d059475ba9b50b54.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "15歳～40代",
+        "gender_impression": "masculine",
+        "voice_features": "落ち着いて話す、少し悪戯気味な声",
+        "voice_role": "学生、会社員、悪戯好き"
+      },
+      "description": "落ち着いて話す、少し悪戯気味な声",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 10588,
+            "catalogID": "b27db36e-2330-43e0-ab54-412fc41cc484",
+            "includesReferenceWav": false,
+            "internalVoiceID": "b27db36e-2330-43e0-ab54-412fc41cc484",
+            "rightsStatus": "approved",
+            "sha256": "9b4e8687a2764ba2bcddf852fc158c29476de8ce1233f59b2a467d678962b195",
+            "url": "assets/b27db36e-2330-43e0-ab54-412fc41cc484/voice-9b4e8687a2764ba2.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/b27db36e-2330-43e0-ab54-412fc41cc484/compatibility-4b7e2eca7791570e.json",
+          "sha256": "dfe64f9ceb03b481bc03ed0e3a9a8d2b298eb49ce179d880db5660dfb07e437f"
+        }
+      },
+      "id": "b27db36e-2330-43e0-ab54-412fc41cc484",
+      "image": null,
+      "name": "男性 学生1",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "ことせかい「説明から声を作る」"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 545324,
+        "sha256": "1bbccf0b558c679aea6ae119661240120366b8b5c92b46696f06440f33cd81c3"
+      },
+      "referenceWav": "assets/b27db36e-2330-43e0-ab54-412fc41cc484/preview-1bbccf0b558c679a.wav",
+      "simpleIcon": {
+        "value": "📥"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "高齢",
+        "gender_impression": "masculine",
+        "voice_features": "低めのしっかりした声、意志がある感じで、ゆっくりと話す",
+        "voice_role": "長老、重要な職についている高齢の人物"
+      },
+      "description": "低めのしっかりした声、意志がある感じで、ゆっくりと話す",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 11107,
+            "catalogID": "b36589a4-d610-4bee-8a8c-d0dda482a45e",
+            "includesReferenceWav": false,
+            "internalVoiceID": "b36589a4-d610-4bee-8a8c-d0dda482a45e",
+            "rightsStatus": "approved",
+            "sha256": "eaab9f14aa7e2296366fb94f1d4637856306acac1dd3ba14040e40a7425e514d",
+            "url": "assets/b36589a4-d610-4bee-8a8c-d0dda482a45e/voice-eaab9f14aa7e2296.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/b36589a4-d610-4bee-8a8c-d0dda482a45e/compatibility-4b7e2eca7791570e.json",
+          "sha256": "04232fed9f10695be1aec0b6878ae1e9709fadae1b4966486cf0d3c0b24bcba7"
+        }
+      },
+      "id": "b36589a4-d610-4bee-8a8c-d0dda482a45e",
+      "image": null,
+      "name": "男性 老人3 長老",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "ことせかい「説明から声を作る」"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 576044,
+        "sha256": "1f88b23a14fd86042c11adacbf14a70239d2f84e9899498392ce0016aa5e65b5"
+      },
+      "referenceWav": "assets/b36589a4-d610-4bee-8a8c-d0dda482a45e/preview-1f88b23a14fd8604.wav",
+      "simpleIcon": {
+        "value": "📥"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "20代～50代",
+        "gender_impression": "masculine",
+        "voice_features": "力強く話す",
+        "voice_role": "体育会系、筋肉ダルマ、腕力、力強い、兵士、兵隊、警官"
+      },
+      "description": "力強く話す",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 11489,
+            "catalogID": "b7f81761-19dd-4b44-afd3-9d6c29f191e5",
+            "includesReferenceWav": false,
+            "internalVoiceID": "b7f81761-19dd-4b44-afd3-9d6c29f191e5",
+            "rightsStatus": "approved",
+            "sha256": "475ca6b72e4588c062a89362e482a8882af76815acf9b2fa82eff7fdf43b1e77",
+            "url": "assets/b7f81761-19dd-4b44-afd3-9d6c29f191e5/voice-475ca6b72e4588c0.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/b7f81761-19dd-4b44-afd3-9d6c29f191e5/compatibility-4b7e2eca7791570e.json",
+          "sha256": "2a2015dc07ab2d8d225bab545755e0389197aa417375817d0b58a4b2814cb5f6"
+        }
+      },
+      "id": "b7f81761-19dd-4b44-afd3-9d6c29f191e5",
+      "image": null,
+      "name": "男性 兵士2",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 296428,
+        "sha256": "7b0aa07e604860f942417ab0bf7605f037e9a9d4cd7dcb8819cf255832de0b64"
+      },
+      "referenceWav": "assets/b7f81761-19dd-4b44-afd3-9d6c29f191e5/preview-7b0aa07e604860f9.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "子供、幼児",
+        "gender_impression": "masculine",
+        "voice_features": "幼い舌足らずな話し方、高めの声",
+        "voice_role": "幼児、幼稚園児、小学校低学年"
+      },
+      "description": "幼い舌足らずな話し方、高めの声",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 10595,
+            "catalogID": "b8cb38ee-b57a-44a6-990b-23515355752f",
+            "includesReferenceWav": false,
+            "internalVoiceID": "b8cb38ee-b57a-44a6-990b-23515355752f",
+            "rightsStatus": "approved",
+            "sha256": "3493c35f985a801d87e71d743b2ae4920dbd646ef29568fc3c4295cf4e7aa5eb",
+            "url": "assets/b8cb38ee-b57a-44a6-990b-23515355752f/voice-3493c35f985a801d.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/b8cb38ee-b57a-44a6-990b-23515355752f/compatibility-4b7e2eca7791570e.json",
+          "sha256": "911d09e8f2a0855b1154919b48ece430bf5f99f05e5ad842ccfbd2ca87bc80b1"
+        }
+      },
+      "id": "b8cb38ee-b57a-44a6-990b-23515355752f",
+      "image": null,
+      "name": "男性 子供2 幼い",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "ことせかい「説明から声を作る」"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 545324,
+        "sha256": "c6398db11f4d8a03571450dab8fef1c2b6259fc1861dc191a171e5f4aabf605c"
+      },
+      "referenceWav": "assets/b8cb38ee-b57a-44a6-990b-23515355752f/preview-c6398db11f4d8a03.wav",
+      "simpleIcon": {
+        "value": "📥"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "幼児、子供、10代",
+        "gender_impression": "feminine",
+        "voice_features": "幼い声だが、しっかり話す",
+        "voice_role": "子供、可愛い、儚い"
+      },
+      "description": "幼い声だが、しっかり話す",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 16865,
+            "catalogID": "b95e12ae-47d3-4c7f-a38f-1d9bacc94bf1",
+            "includesReferenceWav": false,
+            "internalVoiceID": "b95e12ae-47d3-4c7f-a38f-1d9bacc94bf1",
+            "rightsStatus": "approved",
+            "sha256": "42d3e37b3b1d17e1cd83eb78c8be2d45a6e1bedde26c32fa006f3a18f260e308",
+            "url": "assets/b95e12ae-47d3-4c7f-a38f-1d9bacc94bf1/voice-42d3e37b3b1d17e1.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/b95e12ae-47d3-4c7f-a38f-1d9bacc94bf1/compatibility-4b7e2eca7791570e.json",
+          "sha256": "85fd55e632a1843e2d4f21afcdc2780946fc8789a2514fb5f90984e99c952680"
+        }
+      },
+      "id": "b95e12ae-47d3-4c7f-a38f-1d9bacc94bf1",
+      "image": null,
+      "name": "女性 子供5",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 460844,
+        "sha256": "1d3eb27c8910696b8b073203b6ba1ae8e59bea3b93075e12970adc87c7131ad5"
+      },
+      "referenceWav": "assets/b95e12ae-47d3-4c7f-a38f-1d9bacc94bf1/preview-1d3eb27c8910696b.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "20代～30代",
+        "gender_impression": "feminine",
+        "voice_features": "少しトゲのある話し方",
+        "voice_role": "ツンツン、靡かない、気が強い"
+      },
+      "description": "少しトゲのある話し方",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 14950,
+            "catalogID": "bb6acd21-a9ec-498d-b8fc-1c107bc8c3dc",
+            "includesReferenceWav": false,
+            "internalVoiceID": "bb6acd21-a9ec-498d-b8fc-1c107bc8c3dc",
+            "rightsStatus": "approved",
+            "sha256": "ce56c9521e3bd811148ddfef1064cd44cec29a1e9b103a47c61e5b9fffdd9c51",
+            "url": "assets/bb6acd21-a9ec-498d-b8fc-1c107bc8c3dc/voice-ce56c9521e3bd811.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/bb6acd21-a9ec-498d-b8fc-1c107bc8c3dc/compatibility-4b7e2eca7791570e.json",
+          "sha256": "dc53bac40c51bc08f5e462f6ae53776374bdc3e03d6280cf41ab26143d13bead"
+        }
+      },
+      "id": "bb6acd21-a9ec-498d-b8fc-1c107bc8c3dc",
+      "image": null,
+      "name": "女性 気が強い1",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 403244,
+        "sha256": "2711100266c350d3aa847c7ad71c819b7d681ceada17911f8ea31671366a6a41"
+      },
+      "referenceWav": "assets/bb6acd21-a9ec-498d-b8fc-1c107bc8c3dc/preview-2711100266c350d3.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "子供、10代、20代",
+        "gender_impression": "feminine",
+        "voice_features": "語尾まで明瞭に、落ち着いた一定の速さで話す。",
+        "voice_role": "子供、器量よし"
+      },
+      "description": "器量よし、お姉さん風をふかす",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 16481,
+            "catalogID": "c3fdcc3f-66cd-4742-acc2-8b8e26eb9985",
+            "includesReferenceWav": false,
+            "internalVoiceID": "c3fdcc3f-66cd-4742-acc2-8b8e26eb9985",
+            "rightsStatus": "approved",
+            "sha256": "e984c12c5d0daf7a739d6f0d616c8158b2ed029088c2156f367641977134da59",
+            "url": "assets/c3fdcc3f-66cd-4742-acc2-8b8e26eb9985/voice-e984c12c5d0daf7a.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/c3fdcc3f-66cd-4742-acc2-8b8e26eb9985/compatibility-4b7e2eca7791570e.json",
+          "sha256": "27c3764b2ae0460b8a1080ea48e8085e52b61917fa99cf72f806aec7d6643754"
+        }
+      },
+      "id": "c3fdcc3f-66cd-4742-acc2-8b8e26eb9985",
+      "image": null,
+      "name": "女性 子供2",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 448538,
+        "sha256": "8bc98e7564bf59f0c4a3b249be6d4739191309a06caf46f239c9983a8133bb5c"
+      },
+      "referenceWav": "assets/c3fdcc3f-66cd-4742-acc2-8b8e26eb9985/preview-8bc98e7564bf59f0.wav",
+      "simpleIcon": {
+        "value": "🧒"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "30代～60代",
+        "gender_impression": "masculine",
+        "voice_features": "重みのある声、威厳のある話し方",
+        "voice_role": "司令官、高級官僚、司祭、国王、重鎮"
+      },
+      "description": "老練な司令官",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 13151,
+            "catalogID": "c9146bce-0698-4283-be17-70f518b4458d",
+            "includesReferenceWav": false,
+            "internalVoiceID": "c9146bce-0698-4283-be17-70f518b4458d",
+            "rightsStatus": "approved",
+            "sha256": "56ee46b36ef5f414a0586c11e9b639059a5c7169cbde0324212f90f5fd1897de",
+            "url": "assets/c9146bce-0698-4283-be17-70f518b4458d/voice-56ee46b36ef5f414.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/c9146bce-0698-4283-be17-70f518b4458d/compatibility-4b7e2eca7791570e.json",
+          "sha256": "ad174c57a49a91c1ccec81e2ed3303905e8c18c6a0b3c52c4f0b3202123269a3"
+        }
+      },
+      "id": "c9146bce-0698-4283-be17-70f518b4458d",
+      "image": null,
+      "name": "男性 上官2",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 349484,
+        "sha256": "3e026769ca2958869b8ef056da514dc564f7743152e30b7a518667a389c06e41"
+      },
+      "referenceWav": "assets/c9146bce-0698-4283-be17-70f518b4458d/preview-3e026769ca295886.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "20代～40代",
+        "gender_impression": "feminine",
+        "voice_features": "妖艶な雰囲気、セリフの端々に吐息が混じる",
+        "voice_role": "お色気担当、同僚、悪戯好き、口を開くとエッチな雰囲気になる"
+      },
+      "description": "妖艶な雰囲気、セリフの端々に吐息が混じる",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 11763,
+            "catalogID": "d2a4b3ea-e3c0-4f02-9fef-6622bc8c4bfb",
+            "includesReferenceWav": false,
+            "internalVoiceID": "d2a4b3ea-e3c0-4f02-9fef-6622bc8c4bfb",
+            "rightsStatus": "approved",
+            "sha256": "9e535072081401fdad608c83088edf3f3f695ef7407a617c1854c2f2799021c3",
+            "url": "assets/d2a4b3ea-e3c0-4f02-9fef-6622bc8c4bfb/voice-9e535072081401fd.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/d2a4b3ea-e3c0-4f02-9fef-6622bc8c4bfb/compatibility-4b7e2eca7791570e.json",
+          "sha256": "8c8ecefc791af134cc0372893eb477dd8fa159443729ddbf0c15e3dba8fb55b3"
+        }
+      },
+      "id": "d2a4b3ea-e3c0-4f02-9fef-6622bc8c4bfb",
+      "image": null,
+      "name": "女性 エッチなお姉さん2",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 307244,
+        "sha256": "4862140a279815ac90c8f74bcccb686f350e34133a5aff6e14cb9c83726907d7"
+      },
+      "referenceWav": "assets/d2a4b3ea-e3c0-4f02-9fef-6622bc8c4bfb/preview-4862140a279815ac.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "30代～50代",
+        "gender_impression": "feminine",
+        "voice_features": "ぶっきらぼうに話す、折れない性格",
+        "voice_role": "職人、クリエイター"
+      },
+      "description": "ぶっきらぼうに話す、折れない性格",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 10343,
+            "catalogID": "d6d37c6e-f27c-48a3-bb93-219b52c60548",
+            "includesReferenceWav": false,
+            "internalVoiceID": "d6d37c6e-f27c-48a3-bb93-219b52c60548",
+            "rightsStatus": "approved",
+            "sha256": "ef9ba6671f5d6574bc6715d0fc50f0b74e5230e59d1dbcda98e483cf46f98a6b",
+            "url": "assets/d6d37c6e-f27c-48a3-bb93-219b52c60548/voice-ef9ba6671f5d6574.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/d6d37c6e-f27c-48a3-bb93-219b52c60548/compatibility-4b7e2eca7791570e.json",
+          "sha256": "09feef61f553ea89157f19b852b1185bdde7ebcdc66522e0d6a789e96c5c5074"
+        }
+      },
+      "id": "d6d37c6e-f27c-48a3-bb93-219b52c60548",
+      "image": null,
+      "name": "女性 職人気質1",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 265004,
+        "sha256": "1bcf9fc0ee3598bc41389089d05f5b7b97f6644fd0a6850a94b605168a8eb565"
+      },
+      "referenceWav": "assets/d6d37c6e-f27c-48a3-bb93-219b52c60548/preview-1bcf9fc0ee3598bc.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "20代～50代",
+        "gender_impression": "masculine",
+        "voice_features": "力強く話す",
+        "voice_role": "体育会系、筋肉ダルマ、腕力、力強い"
+      },
+      "description": "力強く話す",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 11868,
+            "catalogID": "dbd5919d-ac03-427a-8f97-6e0a28b0ade6",
+            "includesReferenceWav": false,
+            "internalVoiceID": "dbd5919d-ac03-427a-8f97-6e0a28b0ade6",
+            "rightsStatus": "approved",
+            "sha256": "292a262f4411715771aa96bd4e8a0acdf29a3794adb5d30eaac3193ee6289b05",
+            "url": "assets/dbd5919d-ac03-427a-8f97-6e0a28b0ade6/voice-292a262f44117157.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/dbd5919d-ac03-427a-8f97-6e0a28b0ade6/compatibility-4b7e2eca7791570e.json",
+          "sha256": "9008c1adf3630f730d22fa0b4b1496c034e3b1f17f4fcc5409dbe4c4b69e5585"
+        }
+      },
+      "id": "dbd5919d-ac03-427a-8f97-6e0a28b0ade6",
+      "image": null,
+      "name": "男性 兵士3",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 311084,
+        "sha256": "0c0afa97f552352fde6f68720e1426bc7d17cb105a880bb5edee04caef76e81e"
+      },
+      "referenceWav": "assets/dbd5919d-ac03-427a-8f97-6e0a28b0ade6/preview-0c0afa97f552352f.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "30代～60代",
+        "gender_impression": "masculine",
+        "voice_features": "渋い声",
+        "voice_role": "上司、上役、頼れる先輩、父親"
+      },
+      "description": "渋い声",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 10337,
+            "catalogID": "dddf34bb-7f06-4326-a0e3-ded29c7de029",
+            "includesReferenceWav": false,
+            "internalVoiceID": "dddf34bb-7f06-4326-a0e3-ded29c7de029",
+            "rightsStatus": "approved",
+            "sha256": "019a4ee64bb0bc39c92c9c392157cf1668a38c15822b8bdfa98bfc8bd495b69a",
+            "url": "assets/dddf34bb-7f06-4326-a0e3-ded29c7de029/voice-019a4ee64bb0bc39.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/dddf34bb-7f06-4326-a0e3-ded29c7de029/compatibility-4b7e2eca7791570e.json",
+          "sha256": "ff1cda013fb8991710d827d636d9d48975026ee070472dbebe67a665093cb562"
+        }
+      },
+      "id": "dddf34bb-7f06-4326-a0e3-ded29c7de029",
+      "image": null,
+      "name": "男性 初老1",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 265004,
+        "sha256": "9284bf3f221871095c130832de0797aac0d13c62c9ccf8f5d23d6a814e12a2a7"
+      },
+      "referenceWav": "assets/dddf34bb-7f06-4326-a0e3-ded29c7de029/preview-9284bf3f22187109.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "30代～50代",
+        "gender_impression": "feminine",
+        "voice_features": "低めで意志を持った声",
+        "voice_role": "団長、女王、重役"
+      },
+      "description": "低めで意志を持った声",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 9569,
+            "catalogID": "eec2c05d-39ae-4537-a02e-947c7bcb2cf7",
+            "includesReferenceWav": false,
+            "internalVoiceID": "eec2c05d-39ae-4537-a02e-947c7bcb2cf7",
+            "rightsStatus": "approved",
+            "sha256": "c4df5cea5eac14a9cb95d6bde956e7f62eb8312f37343e8d298e8f4545693021",
+            "url": "assets/eec2c05d-39ae-4537-a02e-947c7bcb2cf7/voice-c4df5cea5eac14a9.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/eec2c05d-39ae-4537-a02e-947c7bcb2cf7/compatibility-4b7e2eca7791570e.json",
+          "sha256": "c9f7b1457317ef922f9ce942cf7d72a77819531faad36ff835ac94c1199adbf5"
+        }
+      },
+      "id": "eec2c05d-39ae-4537-a02e-947c7bcb2cf7",
+      "image": null,
+      "name": "女性 上司1",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 241964,
+        "sha256": "c4048e4c09813ff4d2029e491f2aa4caed8be130216d93b72923ca164e18ac0f"
+      },
+      "referenceWav": "assets/eec2c05d-39ae-4537-a02e-947c7bcb2cf7/preview-c4048e4c09813ff4.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "5歳～10代",
+        "gender_impression": "masculine",
+        "voice_features": "舌足らずな話し方",
+        "voice_role": "子供、幼児"
+      },
+      "description": "舌足らずな話し方",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 10588,
+            "catalogID": "f009d53a-1ab0-4d7f-a388-e1c38fa1a27c",
+            "includesReferenceWav": false,
+            "internalVoiceID": "f009d53a-1ab0-4d7f-a388-e1c38fa1a27c",
+            "rightsStatus": "approved",
+            "sha256": "77b53699b5493dac097bbc0cf3bbd9c91e43b99f584850c93383f92bf1a07cd0",
+            "url": "assets/f009d53a-1ab0-4d7f-a388-e1c38fa1a27c/voice-77b53699b5493dac.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/f009d53a-1ab0-4d7f-a388-e1c38fa1a27c/compatibility-4b7e2eca7791570e.json",
+          "sha256": "eee4a247df564bff6088bfc2811d0d8c9f246b46f8626cf76530ba73d81475bd"
+        }
+      },
+      "id": "f009d53a-1ab0-4d7f-a388-e1c38fa1a27c",
+      "image": null,
+      "name": "男性 子供3",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "ことせかい「説明から声を作る」"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 545324,
+        "sha256": "6f0eee4937058b3f79af8fd8175164e4c3d1118f7d111e5b017709667a1e6db9"
+      },
+      "referenceWav": "assets/f009d53a-1ab0-4d7f-a388-e1c38fa1a27c/preview-6f0eee4937058b3f.wav",
+      "simpleIcon": {
+        "value": "📥"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "20代～40代",
+        "gender_impression": "masculine",
+        "voice_features": "力強い話し方、決意をもって話す",
+        "voice_role": "主人公、ヒーロー"
+      },
+      "description": "力強い話し方、決意をもって話す",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 13671,
+            "catalogID": "f650d921-47e0-4232-a64c-6b5ce37b5113",
+            "includesReferenceWav": false,
+            "internalVoiceID": "f650d921-47e0-4232-a64c-6b5ce37b5113",
+            "rightsStatus": "approved",
+            "sha256": "83fc43bf0615a6b9c1b34a92d370161d4bf8d11118e02582875bf39c25532af6",
+            "url": "assets/f650d921-47e0-4232-a64c-6b5ce37b5113/voice-83fc43bf0615a6b9.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/f650d921-47e0-4232-a64c-6b5ce37b5113/compatibility-4b7e2eca7791570e.json",
+          "sha256": "9560213f540b0bfbf8cf2c01981350c442999b7a94115e77addd19b40d4dc918"
+        }
+      },
+      "id": "f650d921-47e0-4232-a64c-6b5ce37b5113",
+      "image": null,
+      "name": "男性 主人公系1",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "ことせかい「説明から声を作る」"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 729644,
+        "sha256": "16ab29bbb5e04356c14d6a51a9350a1f1c07dc328fff620f760d3e08ed3969df"
+      },
+      "referenceWav": "assets/f650d921-47e0-4232-a64c-6b5ce37b5113/preview-16ab29bbb5e04356.wav",
+      "simpleIcon": {
+        "value": "📥"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
+        "age_impression": "幼児、子供、10代",
+        "gender_impression": "masculine",
+        "voice_features": "",
+        "voice_role": "子供、悪ガキ"
+      },
+      "description": "拗ねている感じ",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 8417,
+            "catalogID": "f77c9d60-9fc9-4a37-a05f-4853ac0099b3",
+            "includesReferenceWav": false,
+            "internalVoiceID": "f77c9d60-9fc9-4a37-a05f-4853ac0099b3",
+            "rightsStatus": "approved",
+            "sha256": "e1925a6ab309721ab059ddc182f9320584c02656bd79f2645883b0b7521ff602",
+            "url": "assets/f77c9d60-9fc9-4a37-a05f-4853ac0099b3/voice-e1925a6ab309721a.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/f77c9d60-9fc9-4a37-a05f-4853ac0099b3/compatibility-4b7e2eca7791570e.json",
+          "sha256": "3ff17b3437229e2f73a7ee2da63455ffc507d1789a88616f505cd8672075dd97"
+        }
+      },
+      "id": "f77c9d60-9fc9-4a37-a05f-4853ac0099b3",
+      "image": null,
+      "name": "男性 子供4",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "Irodori-TTS v4-Large"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 207404,
+        "sha256": "433eb60dc6d3a70a6afb1ffc5437981b2d29b34b0a1dba42e53d5ea0ce312f22"
+      },
+      "referenceWav": "assets/f77c9d60-9fc9-4a37-a05f-4853ac0099b3/preview-433eb60dc6d3a70a.wav",
+      "simpleIcon": {
+        "value": "📋"
+      },
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    }
+  ]
+}

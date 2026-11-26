@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ことせかいで使える合成音声の説明と試聴サンプル。">
+<title>ことせかい 声カタログ</title>
+<link rel="stylesheet" href="catalog.css">
+<script src="catalog.js" defer></script>
+</head>
+<body>
+<header><div class="wrap"><p class="eyebrow">ことせかい / Irodori-TTS</p>
+<h1>声カタログ</h1>
+<p>声の雰囲気を読み比べ、気になるものを試聴できます。<br class="desktop">取り込むときは、ことせかいの「用意されたカタログから声を取り込む」を開いてください。</p>
+</div></header>
+<main class="wrap">
+<label for="search">声を探す</label>
+<input type="search" id="search" placeholder="名前や説明で検索" disabled>
+<p id="status" role="status">カタログを読み込み中…</p>
+<ul id="voices" class="cards" aria-label="声の一覧"></ul>
+<noscript>一覧を表示するにはJavaScriptを有効にしてください。</noscript>
+</main>
+<footer class="wrap"><h2>生成元と利用について</h2>
+<p>ここにある声は合成音声です。試聴し、ことせかいに取り込んで読み上げに使えます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。モデル本体は配布していません。</p>
+<p>音声生成：<a href="https://github.com/Aratako/Irodori-TTS">Irodori-TTS（Aratako）</a> ／ 実行：<a href="https://github.com/nyosegawa/speech.cpp">speech.cpp</a> ／ <a href="https://github.com/limura/NovelSpeaker">ことせかい</a></p>
+</footer>
+</body></html>
