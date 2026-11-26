@@ -2117,6 +2117,50 @@
     },
     {
       "attributes": {
+        "age_impression": "",
+        "gender_impression": "masculine",
+        "voice_features": "読み上げ向けの標準音声",
+        "voice_role": "アナウンサー"
+      },
+      "description": "Irodori-TTSで声を指定していないときに使われる、標準の参照音声と同じです。",
+      "engines": {
+        "irodori-tts": {
+          "archive": {
+            "bytes": 12141,
+            "catalogID": "be097f64-6576-43bc-a187-fa29dd3f4c64",
+            "includesReferenceWav": false,
+            "internalVoiceID": "be097f64-6576-43bc-a187-fa29dd3f4c64",
+            "rightsStatus": "approved",
+            "sha256": "50ee12ef08837c37a1ed3effc4e5f0b3b587130918fb03e96d52d51fde2588d9",
+            "url": "assets/be097f64-6576-43bc-a187-fa29dd3f4c64/voice-50ee12ef08837c37.novelspeaker-voice+zip"
+          },
+          "compatibility": "assets/be097f64-6576-43bc-a187-fa29dd3f4c64/compatibility-4b7e2eca7791570e.json",
+          "sha256": "65e9ec91df313595f46f0d21b57906e4c7bb8499a26bfc47cad090939c3eba5b"
+        }
+      },
+      "id": "be097f64-6576-43bc-a187-fa29dd3f4c64",
+      "image": null,
+      "name": "男性 アナウンサー1",
+      "provenance": {
+        "generator": "Irodori-TTS (Aratako)",
+        "model": {
+          "id": "ことせかい標準の参照音声（生成モデルの版は未記録）"
+        },
+        "sourceCitation": "https://github.com/Aratako/Irodori-TTS"
+      },
+      "referenceAudio": {
+        "bytes": 637484,
+        "sha256": "2fe0fa0555852c38829eb237064a2c9f7aa0f3fbc1d8f21afc0d6fc1e02d6257"
+      },
+      "referenceWav": "assets/be097f64-6576-43bc-a187-fa29dd3f4c64/preview-2fe0fa0555852c38.wav",
+      "terms": {
+        "license": "ことせかい音声カタログ利用案内",
+        "status": "approved",
+        "text": "この合成音声は試聴し、ことせかいに取り込んで読み上げに使用できます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。"
+      }
+    },
+    {
+      "attributes": {
         "age_impression": "子供、10代、20代",
         "gender_impression": "feminine",
         "voice_features": "語尾まで明瞭に、落ち着いた一定の速さで話す。",
