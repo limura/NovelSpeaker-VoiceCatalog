@@ -1,9 +1,9 @@
 # ことせかい 声カタログ
 
 [ブラウザで一覧・試聴](https://limura.github.io/NovelSpeaker-VoiceCatalog/) ・
-[ことせかい](https://github.com/limura/NovelSpeaker)
+[ことせかい](https://github.com/limura/NovelSpeaker) ・ [他のアプリ向けの個別ファイルを取得（GitHub Releases）](https://github.com/limura/NovelSpeaker-VoiceCatalog/releases/tag/voice-catalog-20261222)
 
-Irodori-TTSとchibi-ttsの合成音声を試聴し、対応アプリに取り込んで読み上げに使用できます。Irodori-TTSの主モデル本体・教師音声・制作データは収録していません。chibi-ttsは声ごとの追加学習済みGGUFモデルを配布します。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。
+Irodori-TTSとchibi-ttsの合成音声を試聴し、ことせかい やその他の対応ソフトウェアに取り込んで読み上げに使用できます。Irodori-TTSの主モデル本体・教師音声・制作データは収録していません。chibi-ttsは声ごとの追加学習済みGGUFモデルを配布します。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。
 
 音声生成：[Irodori-TTS（Aratako）](https://github.com/Aratako/Irodori-TTS) ／ 実行：[speech.cpp](https://github.com/nyosegawa/speech.cpp)
 

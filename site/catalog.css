@@ -8,3 +8,5 @@
 .engine-nav a{display:inline-block;min-height:44px;padding:.45rem .95rem;border:1px solid var(--line);border-radius:.55rem;background:var(--card);text-decoration:none;font-weight:650}
 .engine-nav a[aria-current="page"]{background:var(--accent);color:var(--bg);border-color:var(--accent)}
 .engine-description{color:var(--muted);margin:.6rem 0 1.1rem}
+
+.manual-download{color:var(--muted);font-size:.95rem;margin:.8rem 0 1.2rem}
