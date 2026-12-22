@@ -12,7 +12,10 @@ Modified by the ことせかい voice catalog project:
 each distributed model adds one synthetic catalog voice using independently
 fine-tuned chibi-tts weights, 700 candidate training sentences (accepted
 counts are in catalog.json), 1000 additional optimization steps and Int4
-GGUF conversion. The additional voice is not endorsed by upstream authors.
+GGUF conversion. The two base speakers are removed from the distributed
+checkpoint by retaining only the selected voice's embeddings and phase-noise
+parameter; no additional training is performed for this export. The additional
+voice is not endorsed by upstream authors.
 Distributed model weights are Apache License 2.0; see LICENSE.txt.
 
 Teacher audio generated with Irodori-TTS v4.1-Small and v4.1-Small-MF

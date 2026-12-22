@@ -24,6 +24,14 @@ class CatalogTest(unittest.TestCase):
     def invalid(self, result):
         self.assertNotEqual(result.returncode,0,result.stdout)
     def test_current(self): self.valid(self.fixture())
+    def test_current_has_one_speaker_per_model(self):
+        from chibi_catalog import metadata
+        site=ROOT/"site"
+        for v in json.loads((site/"catalog.json").read_text())["voices"]:
+            e=v["engines"].get("chibi-tts")
+            if e:
+                model=e["model"]
+                self.assertEqual(metadata((site/model["url"]).read_bytes())["chibi-tts.voices"],[model["voiceID"]])
     def test_old_catalog(self): self.valid(self.fixture(old=True))
     def test_missing_model(self):
         self.invalid(self.fixture(lambda site,v,e:(site/e["model"]["url"]).unlink()))

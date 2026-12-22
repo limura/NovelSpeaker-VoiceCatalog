@@ -19,11 +19,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "c14ccc11114016ea7d34e1c33e0d533644fd2cea8545e1c6530035cc227a7ab2",
-            "url": "assets/01d4d405-c97f-4208-bfc7-e54df93692b7/chibi-model-c14ccc11114016ea.gguf",
+            "sha256": "aba6ffadfac5aae58d05c7ae03564e16d5f68da99fba836473f1a332ba868e18",
+            "url": "assets/01d4d405-c97f-4208-bfc7-e54df93692b7/chibi-model-aba6ffadfac5aae5.gguf",
             "voiceID": "catalog-01d4d405-c97f-4208-bfc7-e54df93692b7"
           },
           "previewAudio": {
@@ -37,7 +37,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "6227e02a32f3a11744159f2e8dc0345943f805f03ce33f51e32d5628ef02d6d2",
+            "checkpointSHA256": "05d756c686f03afebc911e206bcaf5881dcf41c38ebf5f0a8eb6a5077e4ab4db",
             "quantization": "Int4",
             "sourceVoiceSHA256": "e3482c9904a84ddaa54baec039256e53fbc5469412739511c44b6721418b31a0",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -96,11 +96,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "9fe7568e849faa6aec309a4b55c81dd969d94e41bc7080365b885daa6d5b60a6",
-            "url": "assets/01e25dc7-9e95-4b0f-85fc-092e320d2409/chibi-model-9fe7568e849faa6a.gguf",
+            "sha256": "20a8872277c2656bf651cd04eb5cee204d4b13bdce3d2eb474142a34fdcfcea9",
+            "url": "assets/01e25dc7-9e95-4b0f-85fc-092e320d2409/chibi-model-20a8872277c2656b.gguf",
             "voiceID": "catalog-01e25dc7-9e95-4b0f-85fc-092e320d2409"
           },
           "previewAudio": {
@@ -114,7 +114,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "23c12083cd003e5a3b05365058d6355d5d4d4f7c1726ce37cbc8a4ced8c41884",
+            "checkpointSHA256": "d80e74cb549bb472897e85c6d3268923f27301e97260a5324fdf9710efa2875b",
             "quantization": "Int4",
             "sourceVoiceSHA256": "ffcd79271997f42bc3c96b8fed0b0dd43343cbd985533edb806c01400f17306e",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -173,11 +173,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "cd6a85d1f2cac634c21f71d4b462ae9e8c59409d3b45ad235c9c0b06864ca428",
-            "url": "assets/02317e0f-ecc5-4cdc-83a6-7da894663843/chibi-model-cd6a85d1f2cac634.gguf",
+            "sha256": "268e0fd06b831555315f97e9d331e7190329150a9c67f5ab5ff2d29f95e3aa3a",
+            "url": "assets/02317e0f-ecc5-4cdc-83a6-7da894663843/chibi-model-268e0fd06b831555.gguf",
             "voiceID": "catalog-02317e0f-ecc5-4cdc-83a6-7da894663843"
           },
           "previewAudio": {
@@ -191,7 +191,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "f8205ec287a782eff718fb0488c6195f4b825837f19a33720bae4c1890108c0e",
+            "checkpointSHA256": "f1999e8b24850ae4fc485d061a384ae5f1f1e720604873d53135bcea50f4fb7b",
             "quantization": "Int4",
             "sourceVoiceSHA256": "e2aae2c20cf4671774f8e331a089a42cbe67f9f2b8a6732dce6ed87d3dddf393",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -250,11 +250,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "e90b7ffab3e9e581da943103935af267b397bea20813d46abcda6fbb89858ad1",
-            "url": "assets/023f76ac-aa8b-41d6-98aa-524ccadd9376/chibi-model-e90b7ffab3e9e581.gguf",
+            "sha256": "af50399471127eb05d5c4e1be67465d8ec63717380d7dd6d2f61ee5320a533fb",
+            "url": "assets/023f76ac-aa8b-41d6-98aa-524ccadd9376/chibi-model-af50399471127eb0.gguf",
             "voiceID": "catalog-023f76ac-aa8b-41d6-98aa-524ccadd9376"
           },
           "previewAudio": {
@@ -268,7 +268,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "82b7adfe33f7c2e7558c55a1ced30f3f9297be6da4cb39bd2f6b93bfbe2172a8",
+            "checkpointSHA256": "d7b65e15a3e880ff1d6faba1e6eb8e0608346f9ebbf68fa88828e2973f9ef0d9",
             "quantization": "Int4",
             "sourceVoiceSHA256": "27a994a90829a961c4e3fc293ab3fff7083be6b8ec031dead552d99016d8c9bd",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -327,11 +327,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "36f8f4b4dedcae2b869d0556e67a9c55f0614cf037dacbef66be8d796bb8176e",
-            "url": "assets/0816e44e-0638-4bb3-908e-e3a55d3fc436/chibi-model-36f8f4b4dedcae2b.gguf",
+            "sha256": "ff991228e8147df1ee26c62d0130336f5f3a28e2329675e0847ad194684e5e85",
+            "url": "assets/0816e44e-0638-4bb3-908e-e3a55d3fc436/chibi-model-ff991228e8147df1.gguf",
             "voiceID": "catalog-0816e44e-0638-4bb3-908e-e3a55d3fc436"
           },
           "previewAudio": {
@@ -345,7 +345,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "493cc8b410d25aee7a9e50fb71fc9ad935fdbf22b8a883bafe9d916ebc539479",
+            "checkpointSHA256": "58816a841343db197b269b5f13f52646a800726dd50b6dfd411bdae7f68f8ae7",
             "quantization": "Int4",
             "sourceVoiceSHA256": "44361ec58022fd78c3be29b4c6ba01532edbcfbb261e27ba73573b3807c27144",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -404,11 +404,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "fe2b1792996a4e7d01b597610a4e9d790bee35ebf6aac03a27f9df209b2d545e",
-            "url": "assets/12fc8f02-7534-4b8a-991e-99115a5c72a2/chibi-model-fe2b1792996a4e7d.gguf",
+            "sha256": "583840c6ff3aa23c25a2bf0f9be1944acd0c157ce1d5501a21b935fe70d61312",
+            "url": "assets/12fc8f02-7534-4b8a-991e-99115a5c72a2/chibi-model-583840c6ff3aa23c.gguf",
             "voiceID": "catalog-12fc8f02-7534-4b8a-991e-99115a5c72a2"
           },
           "previewAudio": {
@@ -422,7 +422,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "7db9a277856a7922466f5a12ce7541cf528707ac5694e527b5811138b4358edd",
+            "checkpointSHA256": "4fc56fc1dbe61376629b4777b2d30084a6af0a99bf0a27eff1b7f2bb4541a1e3",
             "quantization": "Int4",
             "sourceVoiceSHA256": "b6bf442a2729aeb31bccab2d445d679b5019f9a7c8c23494ac84c831eebfacf7",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -481,11 +481,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "e93c6fc4630a9427b6a3ab03e52c56d49bbf9e8217e8c5ef53b03ccece902040",
-            "url": "assets/152dfc32-6d3d-4802-99e5-c3945f08ba39/chibi-model-e93c6fc4630a9427.gguf",
+            "sha256": "48c8bad540b20ecb686f451bb92eb55149ad544a31ea133b2a5c40db2ff4f733",
+            "url": "assets/152dfc32-6d3d-4802-99e5-c3945f08ba39/chibi-model-48c8bad540b20ecb.gguf",
             "voiceID": "catalog-152dfc32-6d3d-4802-99e5-c3945f08ba39"
           },
           "previewAudio": {
@@ -499,7 +499,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "72f918d34b4d472459dfe9ddec6e2527c4e099b186dd84ceb9c92045aabb3712",
+            "checkpointSHA256": "bce2ff2fb976c9f1ce7061721f40b39fca624563a4670d9eab0516540056bd5e",
             "quantization": "Int4",
             "sourceVoiceSHA256": "a647656e80595647a55f858a80c946af8741d37ca8c084909eed7a8020f1f5a1",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -558,11 +558,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "0f64b8b987ab683c686e2a30033ae882d8631feb994f45803505b99d7bc91c86",
-            "url": "assets/1ce7e9e1-3a82-41a6-97c1-8c87639ef5f0/chibi-model-0f64b8b987ab683c.gguf",
+            "sha256": "f19615233f5473614165139a05ded8dc008d5bcaaa966aaadeea847160c8b39b",
+            "url": "assets/1ce7e9e1-3a82-41a6-97c1-8c87639ef5f0/chibi-model-f19615233f547361.gguf",
             "voiceID": "catalog-1ce7e9e1-3a82-41a6-97c1-8c87639ef5f0"
           },
           "previewAudio": {
@@ -576,7 +576,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "73781ac64277acf6a691655f1c6d5049383c87ed35036d37b285d79909a2210e",
+            "checkpointSHA256": "633097b62f6bb1b24139b94c06f55e260e63dffb275983eca5284b07947717f7",
             "quantization": "Int4",
             "sourceVoiceSHA256": "d6b1ef18be2e535f6c6983924633941eefef2594cf36bed8576e3e2997bdd9df",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -635,11 +635,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "a96c50b6bea047aa64cca9b98eded71e96b54f1995a08dfd09b6110d2456c62c",
-            "url": "assets/202a1182-4960-4a21-8e91-3e1cbb422fda/chibi-model-a96c50b6bea047aa.gguf",
+            "sha256": "37a17ef57a89e1de56b1cea69aa6fcf8179d4aa4220e10951fea26d7ed86b991",
+            "url": "assets/202a1182-4960-4a21-8e91-3e1cbb422fda/chibi-model-37a17ef57a89e1de.gguf",
             "voiceID": "catalog-202a1182-4960-4a21-8e91-3e1cbb422fda"
           },
           "previewAudio": {
@@ -653,7 +653,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "834302183da6bb8db986b742918d6af8535bc560cbf85bc3dfd9f7356a0aeea1",
+            "checkpointSHA256": "8baddd84f5d9051c9997c3cabe41a0ab6f21fc5b2d63b2c77a6166049748f682",
             "quantization": "Int4",
             "sourceVoiceSHA256": "0ec73ed386918cc839dd54653fdca49c40b86751d2a5e63bea4a703580c16c6e",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -712,11 +712,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "72590df2a204f61759726644fc390d6ccbb84cc3f351d8ad650d80b7447fe057",
-            "url": "assets/20343ecf-a3d2-4248-a566-5f1dd58df834/chibi-model-72590df2a204f617.gguf",
+            "sha256": "d2a310c199595f81e9dcbb074df8ddb1138bb5bbd32e0cdcf91650854f5cc49d",
+            "url": "assets/20343ecf-a3d2-4248-a566-5f1dd58df834/chibi-model-d2a310c199595f81.gguf",
             "voiceID": "catalog-20343ecf-a3d2-4248-a566-5f1dd58df834"
           },
           "previewAudio": {
@@ -730,7 +730,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "59b3d7ae4b306757ff631f35e35a5f074b109a5450264800a7da43deff729e62",
+            "checkpointSHA256": "a62b5a74b34af532784ee28ae71ae5bce6c3632b6c6e1f24b1aef1c3839bd295",
             "quantization": "Int4",
             "sourceVoiceSHA256": "bf0bf636e6ba2b0acaa218bc718579b992d0853667bdb2fc8f04db1584949b1e",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -789,11 +789,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "510ccd92456d67627985552ffeef4b3bc9e690d8fc6eb47e2678845893c36c10",
-            "url": "assets/20a044fa-353d-424e-91b9-7ff729fe3706/chibi-model-510ccd92456d6762.gguf",
+            "sha256": "5b9bd7cfcd1286782df54ef1f6cc325df0475c71638eb8fd2e795d25728f9c3b",
+            "url": "assets/20a044fa-353d-424e-91b9-7ff729fe3706/chibi-model-5b9bd7cfcd128678.gguf",
             "voiceID": "catalog-20a044fa-353d-424e-91b9-7ff729fe3706"
           },
           "previewAudio": {
@@ -807,7 +807,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "11e02f14740f74507330c789debc8cdef121d99ec840097c881e520b8e2861b8",
+            "checkpointSHA256": "0c70d2611df3b2973c192f9549deffa2989f689a4833b5aea7af6bd5541df9f2",
             "quantization": "Int4",
             "sourceVoiceSHA256": "d44cada53618a95283e9a8cebdfd846a735ce4d0dd956467fd6062fa0dfc5f07",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -866,11 +866,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "61a1d6271082ed374a64390b19592d8c6eaadaebc16557b3f269e66937fcec85",
-            "url": "assets/2a56f9b0-04a4-4cb8-b8f4-901e5d6fe6b2/chibi-model-61a1d6271082ed37.gguf",
+            "sha256": "720a3263b64290f2ee35f73054f4d05a3dad2eeb31f322ee709a25cd016db7d2",
+            "url": "assets/2a56f9b0-04a4-4cb8-b8f4-901e5d6fe6b2/chibi-model-720a3263b64290f2.gguf",
             "voiceID": "catalog-2a56f9b0-04a4-4cb8-b8f4-901e5d6fe6b2"
           },
           "previewAudio": {
@@ -884,7 +884,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "057c2b1ef7e2107e664b84b4d89c21a942bb4f1d74b65dbf1fb0e9b3246083fe",
+            "checkpointSHA256": "f66b35197552e69a71f7dc28998b800d91d6668ab967c4771fa02a6276f4e660",
             "quantization": "Int4",
             "sourceVoiceSHA256": "cc8ed80606601008f195a14a8b4c9ad797f77f8d047e3af962f79ba67d3aa24e",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -943,11 +943,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "2e7fc50a4584267ee4929ff4be6b767866d41210a603fc090fe2f49d0a91748a",
-            "url": "assets/30d5755c-e211-4d2f-a47e-9ee94524fdde/chibi-model-2e7fc50a4584267e.gguf",
+            "sha256": "203a1b8cccd1fa22dc6bd19e45b83e76adec5b954898010fc04527b60453e234",
+            "url": "assets/30d5755c-e211-4d2f-a47e-9ee94524fdde/chibi-model-203a1b8cccd1fa22.gguf",
             "voiceID": "catalog-30d5755c-e211-4d2f-a47e-9ee94524fdde"
           },
           "previewAudio": {
@@ -961,7 +961,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "f16f074993374fed0de53392dd18955018822176bd1241342611a0c2b1f76572",
+            "checkpointSHA256": "4ac36cbe81d0f99eef0b145a768a2b2db0cf83217a9ca21da85bc79b1a86e5a5",
             "quantization": "Int4",
             "sourceVoiceSHA256": "72deb72c8e0bb143898cc5cc854bc957a2b3b60438651e780ed967411f9cf2a0",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -1020,11 +1020,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "45b7ce020cca747a878bd8c881192e057e0d7a5c5ba914a712f0df948dd9d83e",
-            "url": "assets/38225fdc-4701-4ffc-a1ea-bf0aa4e8f28c/chibi-model-45b7ce020cca747a.gguf",
+            "sha256": "572dae4449c37adc898a5b2ede9001c31c01e19c99e2b2a79b5ce63a08e70769",
+            "url": "assets/38225fdc-4701-4ffc-a1ea-bf0aa4e8f28c/chibi-model-572dae4449c37adc.gguf",
             "voiceID": "catalog-38225fdc-4701-4ffc-a1ea-bf0aa4e8f28c"
           },
           "previewAudio": {
@@ -1038,7 +1038,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "1d0a50a3c21ea85f6853f6b758b418f53ee32db5ab8dbab33a129507725ca77f",
+            "checkpointSHA256": "28bd2e181b47709b3dce9f6c1077fb6ca878d1c1930da6ce9746805495f1caf7",
             "quantization": "Int4",
             "sourceVoiceSHA256": "aaff973b910bbb07817fe80f4c727d0ec336e0d29c184e6307f0334d32855300",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -1097,11 +1097,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "d4b391c8e6a618cb9e7a487273fd6cbf533f91c786e82ac1c2479674969e5440",
-            "url": "assets/3a51d98c-4849-4c7b-98d6-a48a8377fb6f/chibi-model-d4b391c8e6a618cb.gguf",
+            "sha256": "d20c6aee9bd686bf0cc3ec6fc168c3b2ef4baa1f9b33f7f17f4616861c89a008",
+            "url": "assets/3a51d98c-4849-4c7b-98d6-a48a8377fb6f/chibi-model-d20c6aee9bd686bf.gguf",
             "voiceID": "catalog-3a51d98c-4849-4c7b-98d6-a48a8377fb6f"
           },
           "previewAudio": {
@@ -1115,7 +1115,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "8e9b338d98d30cd19cd86c5b81f3676cd0570a05989d8b1ccff88ae2287e6632",
+            "checkpointSHA256": "7c3a5e540e6aed4fa0e89ab96131415ced9de12505efcfa5cd300acd2439c131",
             "quantization": "Int4",
             "sourceVoiceSHA256": "ce2e60c767af8937b495e6805031d865700d72258d6a22f0c66ab0169eddd51c",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -1174,11 +1174,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "7e46622492b4423f4b28789765d57813d33043e73ece977596f62de6719774b2",
-            "url": "assets/3aa3b402-f885-40ab-bd8a-5ea1860ef12b/chibi-model-7e46622492b4423f.gguf",
+            "sha256": "15cce76848a2d1d766816df5755e5360c135d68412ccf20545c2c3b5ff4497e5",
+            "url": "assets/3aa3b402-f885-40ab-bd8a-5ea1860ef12b/chibi-model-15cce76848a2d1d7.gguf",
             "voiceID": "catalog-3aa3b402-f885-40ab-bd8a-5ea1860ef12b"
           },
           "previewAudio": {
@@ -1192,7 +1192,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "1292ddeb82fbc9847ac04c34785be0a1c4cd81573ed4a9fb1f2634352e643bfb",
+            "checkpointSHA256": "d9cafff5b73bc6e1d46c9368b03a7993ed4ac3eb1fa017ffbe111107f4aa557c",
             "quantization": "Int4",
             "sourceVoiceSHA256": "cca624974f43ff1b8681744f12fe25c6fbd3d07c14a2fee690d8b0085248c80b",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -1251,11 +1251,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101664,
+            "bytes": 3098560,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "bdc5954dca57fa29eadaecaa2e6e82fe6e2ece6eef3b60ed059aba596398349c",
-            "url": "assets/3e7d03ee-22ac-4821-8182-51892ee01546/chibi-model-bdc5954dca57fa29.gguf",
+            "sha256": "6d5ded3e8c525831c9aba24f880a2f929140c3587f27c6b36b907f3d680f5783",
+            "url": "assets/3e7d03ee-22ac-4821-8182-51892ee01546/chibi-model-6d5ded3e8c525831.gguf",
             "voiceID": "kotosekai-narrator-v1"
           },
           "previewAudio": {
@@ -1269,7 +1269,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "098510b9ae21060f53ed8e1cb168a9194dbc4e4f87b82096915b6fa6740263c7",
+            "checkpointSHA256": "1fb2101d8ad6fb951ec20341b11774f80d38bdb156efe7badf3d0c18df1dedd3",
             "quantization": "Int4",
             "sourceVoiceSHA256": "616c7413e66592d51f995cfdc94cdcba330c04d8feb2ba0a65b5f3957edb30a1",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -1328,11 +1328,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "5677a7a82e3859f86e74a2267a90d9e3d627b860e5a5144355e6cac68a94b5a2",
-            "url": "assets/4088f690-1759-4b0a-9674-48764887c286/chibi-model-5677a7a82e3859f8.gguf",
+            "sha256": "adbb70dff8b663db385feac9e8a314158b791847089ab75406becd2fccde0d68",
+            "url": "assets/4088f690-1759-4b0a-9674-48764887c286/chibi-model-adbb70dff8b663db.gguf",
             "voiceID": "catalog-4088f690-1759-4b0a-9674-48764887c286"
           },
           "previewAudio": {
@@ -1346,7 +1346,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "06c5ff6f7fde5572dc014be05c606b1aac9e63477eb7666efd3b1c653ca76ad0",
+            "checkpointSHA256": "4c50d4b99643b7043f34c5c41072763528a4bf84d8bc0d6f6fa9222e191fef06",
             "quantization": "Int4",
             "sourceVoiceSHA256": "cf081143fe85ac896155c017d7971b842206fe847c19c1ebf330c920a9cf039d",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -1405,11 +1405,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101664,
+            "bytes": 3098560,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "2e3c4e4b5dbba953be5ed187447c03dad1a4fd313ac2abe6c97b5c327b9786ee",
-            "url": "assets/45b1f747-84b5-4f11-b315-7f62bfeb5610/chibi-model-2e3c4e4b5dbba953.gguf",
+            "sha256": "a0ef1e5ca92b86fcb0e40245e192918f19a550207388d2e907e00c9b5fa52b71",
+            "url": "assets/45b1f747-84b5-4f11-b315-7f62bfeb5610/chibi-model-a0ef1e5ca92b86fc.gguf",
             "voiceID": "catalog-oneesan"
           },
           "previewAudio": {
@@ -1423,7 +1423,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "7a22cc6b585b1947e25692321fb9e2e5259a3365ddd30446f32b845b04360100",
+            "checkpointSHA256": "709c662fdccce44dd330732e3b680af0b17a2969e75a08d06af9f7bccaa06b0a",
             "quantization": "Int4",
             "sourceVoiceSHA256": "c3bc4ac59fedc43ab63f919e3d737768e7dd90d4e2ff71d07f501e8982f6a746",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -1482,11 +1482,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "13bcab3ed89e6d91ada1be833e72636e21672d914516176761567fc6cbac1fcd",
-            "url": "assets/4ce93b0b-e4ff-407d-863a-dfd26182e762/chibi-model-13bcab3ed89e6d91.gguf",
+            "sha256": "3734d8d65cd539ff97c94ca86ceb23d841366862e1740cb1d8482bf8cb301f8d",
+            "url": "assets/4ce93b0b-e4ff-407d-863a-dfd26182e762/chibi-model-3734d8d65cd539ff.gguf",
             "voiceID": "catalog-4ce93b0b-e4ff-407d-863a-dfd26182e762"
           },
           "previewAudio": {
@@ -1500,7 +1500,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "19ecd3741cfbf4afbd00b89ec0fc0c4d0d9e0d442f1f4c7bab8a43710821cdfb",
+            "checkpointSHA256": "1b731ddcca737f1e3f586b005b7fb8c22303947f237494a88bf247d802d49611",
             "quantization": "Int4",
             "sourceVoiceSHA256": "e879b4f1b9017753c3f87602a04f625384ba18686ea4e6df96697d4ff5e114bb",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -1559,11 +1559,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "83542690c1be8fa9614a277f5f8b60e73e583cff31578edf5c24a776df791755",
-            "url": "assets/4f12ecd5-b9b9-477f-bff1-ea280b083d22/chibi-model-83542690c1be8fa9.gguf",
+            "sha256": "63654345efe500c0e2caadc936a6ec69f5107836259b9119fedcd14c20584d64",
+            "url": "assets/4f12ecd5-b9b9-477f-bff1-ea280b083d22/chibi-model-63654345efe500c0.gguf",
             "voiceID": "catalog-4f12ecd5-b9b9-477f-bff1-ea280b083d22"
           },
           "previewAudio": {
@@ -1577,7 +1577,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "519888271be070a19dc59b076acfe3afab6e4a3ebc4133ffca9f97887d197ccb",
+            "checkpointSHA256": "1bec2c71830cfc73b5e6c0797d5f486ec4683951542b247ffd2675d59d7cd2fa",
             "quantization": "Int4",
             "sourceVoiceSHA256": "e4590c1837ad13e81898c5cc1c5071c2e3ead124ffbed6e8e394ef7b396a767a",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -1636,11 +1636,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "ab660f0b54901dc1d3354258ca6f8c111774af9e8ab0b572cfe112496483953b",
-            "url": "assets/530fab55-fc40-4bb2-b9ee-f584ab5463ff/chibi-model-ab660f0b54901dc1.gguf",
+            "sha256": "1e249dde4065686c6863c4052a0a1b9cac51433221864c68806a68256c26246b",
+            "url": "assets/530fab55-fc40-4bb2-b9ee-f584ab5463ff/chibi-model-1e249dde4065686c.gguf",
             "voiceID": "catalog-530fab55-fc40-4bb2-b9ee-f584ab5463ff"
           },
           "previewAudio": {
@@ -1654,7 +1654,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "4c4bd2e189fbf8a573e4cb4b3043d84b9e893306986acfe1981eb5163bd709b4",
+            "checkpointSHA256": "b3076441e9997fae301e65b4ca8dc0bb20608d6945133ae3b8042bffe07e62f0",
             "quantization": "Int4",
             "sourceVoiceSHA256": "4bc471b97a433c578dad1635e980903295b5490242f4fcd00811c0dce1b94a7f",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -1713,11 +1713,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "ae22bf0101ac51ed661be19eb3e8226afff2957926dede512d5b10065e04a1a1",
-            "url": "assets/541959c4-2c71-424c-a2eb-53216a38a963/chibi-model-ae22bf0101ac51ed.gguf",
+            "sha256": "aded77c0f399be946337d10084d7feb5d330b8ee2018cffe2a1472b4fe9afd15",
+            "url": "assets/541959c4-2c71-424c-a2eb-53216a38a963/chibi-model-aded77c0f399be94.gguf",
             "voiceID": "catalog-541959c4-2c71-424c-a2eb-53216a38a963"
           },
           "previewAudio": {
@@ -1731,7 +1731,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "0e700a48dbcfc64cf59a3e4858ef7c21567196fa89b1f018c0ebcbd4923d5928",
+            "checkpointSHA256": "8cd789e3a9ede8a30dc06f43eba2a311f70ee32d0232ef9793091f944d9aeeb6",
             "quantization": "Int4",
             "sourceVoiceSHA256": "74a8889b5e3f06d18c68ba4adde0429831405c600ff6d161d767bcb64be8ea78",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -1790,11 +1790,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "f79f2b551cba3bd2c11ca23e903f70b4a96a35d96c1cc30798ab43d91f5ff776",
-            "url": "assets/5730dd4c-4768-4ee7-ab7c-faf9119256f6/chibi-model-f79f2b551cba3bd2.gguf",
+            "sha256": "6ce913fb75d9aee90631a1b0ca5f961d574afa92747cd66a3b57f3787dfdd67e",
+            "url": "assets/5730dd4c-4768-4ee7-ab7c-faf9119256f6/chibi-model-6ce913fb75d9aee9.gguf",
             "voiceID": "catalog-5730dd4c-4768-4ee7-ab7c-faf9119256f6"
           },
           "previewAudio": {
@@ -1808,7 +1808,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "77ff9b97f5c59708a8162ed68bcaa21219f466bbe205b4750986887a8160d924",
+            "checkpointSHA256": "430a7837e01da358689066c69b07c319aa72d843479f208993b3d1952fb9cb5e",
             "quantization": "Int4",
             "sourceVoiceSHA256": "2f4a43bd4ca55247b1890e9464b6a61af604089840eee7bf639db49dc8af9b68",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -1867,11 +1867,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101664,
+            "bytes": 3098560,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "72cc913b277a17243f83650ba9854056fc1308018049c5ce2e9acd349fa77658",
-            "url": "assets/59cbc335-c3f6-48e5-acaf-74081d643096/chibi-model-72cc913b277a1724.gguf",
+            "sha256": "eaa9a12efe754d075ead54ccaf98c96c1a03244dffa8537bfa1d8be36ed846cd",
+            "url": "assets/59cbc335-c3f6-48e5-acaf-74081d643096/chibi-model-eaa9a12efe754d07.gguf",
             "voiceID": "catalog-elder"
           },
           "previewAudio": {
@@ -1885,7 +1885,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "2c33cee9454054f3d631b388d6cf2e5cee3fa858f52def4b83d4f0a0af0f51bf",
+            "checkpointSHA256": "5680b2ae19c240fdff78bc0fc789bf8d27445c61e2a0a561eb09c5f2f8bd9d34",
             "quantization": "Int4",
             "sourceVoiceSHA256": "3d6c44c8c0863367d21e2c95e50438e50f1e6fb55e934ededa59a40c24aa9f25",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -1944,11 +1944,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "f5fcd7d19f4501b6c8d0d8138238da78b39146fdf4d3b3acdec1edff08b1b846",
-            "url": "assets/5b62f28f-706e-49a6-9fac-fe760109471e/chibi-model-f5fcd7d19f4501b6.gguf",
+            "sha256": "843d4403dbe09cc5f35ee47f409cbff4132fed415f29a1ecdfb1518c35ca30a3",
+            "url": "assets/5b62f28f-706e-49a6-9fac-fe760109471e/chibi-model-843d4403dbe09cc5.gguf",
             "voiceID": "catalog-5b62f28f-706e-49a6-9fac-fe760109471e"
           },
           "previewAudio": {
@@ -1962,7 +1962,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "a063e11de2eef18f734969873488efe8fee8106b977ea93c1cff8813ae8625a3",
+            "checkpointSHA256": "ab4713b121674b0d0d71a3d91829ca4776f2ef2d7692e266913953458858b6ca",
             "quantization": "Int4",
             "sourceVoiceSHA256": "e70d5de126bcdbf19f2d52be21dd6ce347210e64fa8d6a633864cbad1e3f83ef",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -2021,11 +2021,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "3f0aa3dd0c5ba81be4048439a206364056566e89ef7d903472dfe1c1a1dcec56",
-            "url": "assets/631316e9-30fa-4d78-9c87-78107408a2ff/chibi-model-3f0aa3dd0c5ba81b.gguf",
+            "sha256": "5fe8bc62a65274b5ba79d3f4b88386f8856aa6d61d827e8e0893768fa071e335",
+            "url": "assets/631316e9-30fa-4d78-9c87-78107408a2ff/chibi-model-5fe8bc62a65274b5.gguf",
             "voiceID": "catalog-631316e9-30fa-4d78-9c87-78107408a2ff"
           },
           "previewAudio": {
@@ -2039,7 +2039,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "5c76cdc3d2973d0cd1e4785a2759e96163347146fd151298bc4be8da7a1c5bbb",
+            "checkpointSHA256": "e38de6f6f85b5255b4c95808d664ff894355be914e22a65c1ccb7cbb5e0ba2df",
             "quantization": "Int4",
             "sourceVoiceSHA256": "466ab011de225c8d09fe23d89460ed9cdad210f0ea6a6ddb80b8e431c0dfffcb",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -2098,11 +2098,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "6e65d8e546573a23f8c35550ec877af5b4c9f00d0aef0e5ec76b795d2cec3095",
-            "url": "assets/69dd0b33-6ec5-49b4-8848-24155ff34669/chibi-model-6e65d8e546573a23.gguf",
+            "sha256": "53e6bceb7319b44efb2541959994df29600d8402f7c33d5448d0d362b87d1385",
+            "url": "assets/69dd0b33-6ec5-49b4-8848-24155ff34669/chibi-model-53e6bceb7319b44e.gguf",
             "voiceID": "catalog-69dd0b33-6ec5-49b4-8848-24155ff34669"
           },
           "previewAudio": {
@@ -2116,7 +2116,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "f6f73ca6d99aefb74c3b6c83e7bf826ab2ffacfaa0998a500dac1f668446feef",
+            "checkpointSHA256": "f2f26c5bc58368f33a711f9568458a39b61e3eb7d01ab89f5d005c4353e6d02c",
             "quantization": "Int4",
             "sourceVoiceSHA256": "097c97a447765e7428aef8b4d922acc21787ce87fcc4792b377c6e2ec55df585",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -2175,11 +2175,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "62ea58c5d0d1e2e8ecc1b26434cdb80659714e840704d3c6d3d6d8470bf6e337",
-            "url": "assets/726be06d-f1cb-4ad0-974a-e877d03c254a/chibi-model-62ea58c5d0d1e2e8.gguf",
+            "sha256": "70459e6dae0bcad78da874afbdb810a0cebe8ffdbd7226f4f37ccfb22ef27b5a",
+            "url": "assets/726be06d-f1cb-4ad0-974a-e877d03c254a/chibi-model-70459e6dae0bcad7.gguf",
             "voiceID": "catalog-726be06d-f1cb-4ad0-974a-e877d03c254a"
           },
           "previewAudio": {
@@ -2193,7 +2193,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "720263648e5f03bb5a3a3c3c8391579ce288901e10ce26b225ff38e1baef6b02",
+            "checkpointSHA256": "8534a9353cdb80551b24545c473ecae83824627443b8e65f811f6a3ade1ce386",
             "quantization": "Int4",
             "sourceVoiceSHA256": "376232a4627756b6e16d44028ac19099cefbc696aa1b0195e701fc9337780640",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -2252,11 +2252,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "7e8186efcc64b69fd9a84a46e1acd17d99a449d6448b25371728236efa4c484c",
-            "url": "assets/730419d0-8164-4f52-99b9-8800f0b869bd/chibi-model-7e8186efcc64b69f.gguf",
+            "sha256": "0f8960bd32d744416aac9fb67b1c8bcb1a1688925ddfcba14eb7d78649853eb5",
+            "url": "assets/730419d0-8164-4f52-99b9-8800f0b869bd/chibi-model-0f8960bd32d74441.gguf",
             "voiceID": "catalog-730419d0-8164-4f52-99b9-8800f0b869bd"
           },
           "previewAudio": {
@@ -2270,7 +2270,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "2d0c709b573ef781bcde699400c7b2aaf93e8991a1ec008b7b3151097dafe100",
+            "checkpointSHA256": "ee0b269488022b1066e628e0e6152335f21b81319c729cf7da936e98811107f9",
             "quantization": "Int4",
             "sourceVoiceSHA256": "d9b2a297ce712ef949b94f5a5587bcd5448181d02b6b7cf7bd758402a0ce310a",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -2329,11 +2329,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "a41aca7454da80d777d20c902b2cc9f7adaa9fe1224128023abdeb3201d6dec0",
-            "url": "assets/746269ad-ead3-4c15-bd44-d0411b4fcf00/chibi-model-a41aca7454da80d7.gguf",
+            "sha256": "95a2499dd25421ccb697e8eac451c910c130eebaadcbc628dde2ef72d3886c47",
+            "url": "assets/746269ad-ead3-4c15-bd44-d0411b4fcf00/chibi-model-95a2499dd25421cc.gguf",
             "voiceID": "catalog-746269ad-ead3-4c15-bd44-d0411b4fcf00"
           },
           "previewAudio": {
@@ -2347,7 +2347,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "e058240903e43b60c0343eec804cde865c08cc9e65b1671f139abf3e5f8b0266",
+            "checkpointSHA256": "6dcd8572f3f8281ef72209748079c0debd4b973045dbf227f5851ddb4f300801",
             "quantization": "Int4",
             "sourceVoiceSHA256": "f343598f143f648fac731bcedac203886a1c26cb55c50eaa442401504637b3c6",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -2406,11 +2406,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "bf6c6a22c1d46990baa73416905abad16e0f112be29527236ac00e38c245d896",
-            "url": "assets/82980b33-3096-47c2-9093-ce2d59aa6840/chibi-model-bf6c6a22c1d46990.gguf",
+            "sha256": "57387de80dade8d02142c067f736feb2a7104e7599f42e37328035759ab3f79b",
+            "url": "assets/82980b33-3096-47c2-9093-ce2d59aa6840/chibi-model-57387de80dade8d0.gguf",
             "voiceID": "catalog-82980b33-3096-47c2-9093-ce2d59aa6840"
           },
           "previewAudio": {
@@ -2424,7 +2424,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "91a798225432d9b9d64158f00e4323c7ac96654ff0d9e061049cdde46772efd2",
+            "checkpointSHA256": "327a80706615a80ccaa458feeb5481a348301ba673bdb575b0d2e8915d2a7d9f",
             "quantization": "Int4",
             "sourceVoiceSHA256": "72dab7c84ae2fca9288746308160d2eb285b1b6dea718b85107c0e10b1151874",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -2483,11 +2483,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "d48deff13e386359fdc66ea310a41657022dc81bd5b5f8117bc8ed0c26f7b37d",
-            "url": "assets/82b94b6c-8e96-417e-b1f2-6aaebda13e30/chibi-model-d48deff13e386359.gguf",
+            "sha256": "10e94ca8f87da1f36aeeea96c936ac918e0322c8130c269aff836e83a58cb6bc",
+            "url": "assets/82b94b6c-8e96-417e-b1f2-6aaebda13e30/chibi-model-10e94ca8f87da1f3.gguf",
             "voiceID": "catalog-82b94b6c-8e96-417e-b1f2-6aaebda13e30"
           },
           "previewAudio": {
@@ -2501,7 +2501,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "8a25af91f37da383312a7d7fd1691778620b065b541935b38b7b2fc078e6b96d",
+            "checkpointSHA256": "704afd1dd6831c58d5237a93f104a35ede922f86f0d0b8dbe4d9e9552aa8bd74",
             "quantization": "Int4",
             "sourceVoiceSHA256": "3188657c3235e9261816cf19335e85344ba9fde62330a58d809b4f80b98c7c87",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -2560,11 +2560,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "21ec65ac91c1a14c3418fec26f394c26c115957e296c127cd0a97738939c0be1",
-            "url": "assets/839c7900-86d9-4877-b194-404e0395601a/chibi-model-21ec65ac91c1a14c.gguf",
+            "sha256": "c5ab381daefcd450d3a6636a6baa03aca1596351fdb29cfda6acaaf6fec895be",
+            "url": "assets/839c7900-86d9-4877-b194-404e0395601a/chibi-model-c5ab381daefcd450.gguf",
             "voiceID": "catalog-839c7900-86d9-4877-b194-404e0395601a"
           },
           "previewAudio": {
@@ -2578,7 +2578,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "4c22afb3701c2ae4948deb968de8fab1dc84de7d4ae8d9d7ebf02329676e3e3d",
+            "checkpointSHA256": "87543f288bc1b39a54313ef056d7b3bbe6c253451aeaaa8ef0c8c576e63e0891",
             "quantization": "Int4",
             "sourceVoiceSHA256": "39fbf5693cfb18af33fb895bc57f7b6a2e6034d7737b8c1f4758f83171790559",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -2637,11 +2637,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "a5108ad4427d8976c7657791e107c2f5e897698c399a342e2b1fc251642eb771",
-            "url": "assets/8a6cead9-b22c-492f-ae4a-31441d769d76/chibi-model-a5108ad4427d8976.gguf",
+            "sha256": "49aa54153392a5a262a7b4ce8dfc7fba29166a8a639d55014d87e0b2c65ecefa",
+            "url": "assets/8a6cead9-b22c-492f-ae4a-31441d769d76/chibi-model-49aa54153392a5a2.gguf",
             "voiceID": "catalog-8a6cead9-b22c-492f-ae4a-31441d769d76"
           },
           "previewAudio": {
@@ -2655,7 +2655,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "7aaab102061cd98ad0e792d2183e3b15b4c5c7db6a7873df0eb4220c858b4a2e",
+            "checkpointSHA256": "4b4232989ee4810320730546c39d092c3900c26cdded15da71ff187997cd3ed7",
             "quantization": "Int4",
             "sourceVoiceSHA256": "46250d619d3347572f9a3e91201b5a9b392ba674d52f682cebf6dceb51f22dee",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -2714,11 +2714,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "65d8eb5408752cac9e16555b07b9e1d92fdd9ea23a26c8cdf0554e3f5e89e9dc",
-            "url": "assets/94cc1179-9a82-4702-a86a-565107547d52/chibi-model-65d8eb5408752cac.gguf",
+            "sha256": "4dde460f63698efba18e2d8ed917cecfbe14a0b9b23c2e8c21fc22f2125de2a0",
+            "url": "assets/94cc1179-9a82-4702-a86a-565107547d52/chibi-model-4dde460f63698efb.gguf",
             "voiceID": "catalog-94cc1179-9a82-4702-a86a-565107547d52"
           },
           "previewAudio": {
@@ -2732,7 +2732,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "db82dc189c3c97004cfd547a53d128b2f44d5cb18cdf9f120976b1676f5c4d0a",
+            "checkpointSHA256": "4c82a96956d58b7e553d8ab2094f3b14cdde114913da26e86ee893b4897b4fe5",
             "quantization": "Int4",
             "sourceVoiceSHA256": "0e387b262558ab0b08f50c230d6d490578c11f5d5b7855fe6acb90e39feae5d2",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -2791,11 +2791,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "2acc910d068ca32980b184cd17cfd5fdbab7677d70fa87b4309bbbd8cd586f55",
-            "url": "assets/9728c107-a3e7-42b6-9690-58e0135642b1/chibi-model-2acc910d068ca329.gguf",
+            "sha256": "a05fbc812ae016d5e82e8a32ae6ab5a9a931386aa07434d49771512b0c40a431",
+            "url": "assets/9728c107-a3e7-42b6-9690-58e0135642b1/chibi-model-a05fbc812ae016d5.gguf",
             "voiceID": "catalog-9728c107-a3e7-42b6-9690-58e0135642b1"
           },
           "previewAudio": {
@@ -2809,7 +2809,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "9192505de4802183b6a672497de538595dc96c7dd6c0ed4fa7cc0a0e89595fcb",
+            "checkpointSHA256": "2f1056b4e03ae6f73a2474a887727a748ff1c8628e3f0667579686f58a6ce0df",
             "quantization": "Int4",
             "sourceVoiceSHA256": "ad27b831ce8e905fb14368700827767e725223a8bfabe2edf9c7c56eb1508f9d",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -2868,11 +2868,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "e5ac45cf80ba51614f6e4e9250fe59b9422769757c8154983c94ba7c599e6466",
-            "url": "assets/9d48545b-b184-462c-ab4c-9f44a6c7c954/chibi-model-e5ac45cf80ba5161.gguf",
+            "sha256": "34890f327a43b4892b2586cab3fc36b5b5dc2c42e3ad9b5f0ae764f3131659d1",
+            "url": "assets/9d48545b-b184-462c-ab4c-9f44a6c7c954/chibi-model-34890f327a43b489.gguf",
             "voiceID": "catalog-9d48545b-b184-462c-ab4c-9f44a6c7c954"
           },
           "previewAudio": {
@@ -2886,7 +2886,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "10a79d721a9e45d0eac6c884a4832e445188bc8db8cfaabfbc6e891f978f1532",
+            "checkpointSHA256": "3c31289eba524263bd60c4c9fdd8b18950d1a37d64c93cbf5da308028141d98d",
             "quantization": "Int4",
             "sourceVoiceSHA256": "1e463581c719a24f16a4891e1563aea3778b092e395328cf4b798739c650589d",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -2945,11 +2945,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "0cfce0e8943d66cfdb525b4058c3a305f57545a560d5d75fa2b52c17189bc8a8",
-            "url": "assets/a72eed22-ed38-40e6-90e9-a36b64369169/chibi-model-0cfce0e8943d66cf.gguf",
+            "sha256": "4408dae5be862edf14813e0b2fb95ac5195550402b7826b99b66950395d506ec",
+            "url": "assets/a72eed22-ed38-40e6-90e9-a36b64369169/chibi-model-4408dae5be862edf.gguf",
             "voiceID": "catalog-a72eed22-ed38-40e6-90e9-a36b64369169"
           },
           "previewAudio": {
@@ -2963,7 +2963,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "23187ec269ad8ba974079afcf090c39ca168b35593dd34e9d0fa2591b04e95de",
+            "checkpointSHA256": "a5fa6bacc51ce4244da4d026e057017cb9500e74826dd74c9501ed39bdcf1204",
             "quantization": "Int4",
             "sourceVoiceSHA256": "5a505cb75944ddd42eea30ffc56973337433cfe4a681bbe5d2ba31babc4a5628",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -3022,11 +3022,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "98b0c1a4ff556941936741d7bbe9b6aabcb0c6f34dcb11d9ade0bdbe3e4b6c8d",
-            "url": "assets/a8d58493-7de8-45cd-9159-cdc9c1924ef1/chibi-model-98b0c1a4ff556941.gguf",
+            "sha256": "ce7801da980f843f8badfa827b55e9f3198c8e9a33db884f94625bd84d2443f2",
+            "url": "assets/a8d58493-7de8-45cd-9159-cdc9c1924ef1/chibi-model-ce7801da980f843f.gguf",
             "voiceID": "catalog-a8d58493-7de8-45cd-9159-cdc9c1924ef1"
           },
           "previewAudio": {
@@ -3040,7 +3040,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "0b9271454e22898990d85d37f1ba12befe27a14b52dc8708c13da9cb1ec96363",
+            "checkpointSHA256": "cac5629adef53515002f4a7abfe93056e34b16374d165fef7682b9bfea24c353",
             "quantization": "Int4",
             "sourceVoiceSHA256": "4ed7434453a9bbcfab639ff7638f2a9da1b6db968aa2cb2b2767f838011d7eef",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -3099,11 +3099,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "89c11c23be8d625c1b13166c8bc68775e8e337239c229366c97b9ae7db01d6da",
-            "url": "assets/af0a9275-116c-4eb1-bad2-c8fec97b82a6/chibi-model-89c11c23be8d625c.gguf",
+            "sha256": "58b4b5c3739cf27cd8cd85563ad9c1f0f3754287a8f3ccfee6725ca9d5803249",
+            "url": "assets/af0a9275-116c-4eb1-bad2-c8fec97b82a6/chibi-model-58b4b5c3739cf27c.gguf",
             "voiceID": "catalog-af0a9275-116c-4eb1-bad2-c8fec97b82a6"
           },
           "previewAudio": {
@@ -3117,7 +3117,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "6b11e66937562f05999553fcc3d39fb93d2b0c48e39d958c886c15a4df552a8f",
+            "checkpointSHA256": "592872c955c12ca27f26bccac1182e457f048e56813a6ec20820579c67af54ca",
             "quantization": "Int4",
             "sourceVoiceSHA256": "6b2ddfd8e8cba6ce3a4ac446faecff5f9390a643b53ed28a46a7df07ccc25828",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -3176,11 +3176,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "7fd44cc701e152e270a3109b0ad66c399fc616e461da55b7800e9b4048fe7903",
-            "url": "assets/afba8944-781f-4862-b180-bc600c622df0/chibi-model-7fd44cc701e152e2.gguf",
+            "sha256": "70ae35ee94c377d3e56cad7cd5da16d06bb2ad2f30c2389d30588872f2ca5fbd",
+            "url": "assets/afba8944-781f-4862-b180-bc600c622df0/chibi-model-70ae35ee94c377d3.gguf",
             "voiceID": "catalog-afba8944-781f-4862-b180-bc600c622df0"
           },
           "previewAudio": {
@@ -3194,7 +3194,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "cc815d9d119404a97365f18e8cce33e6da92ed5d715df6cf64f340d0768ba6fc",
+            "checkpointSHA256": "62e8ef9ff0d684bee4324bc68bd7e5c892d42f859cdb874d396a9df37f18bfbd",
             "quantization": "Int4",
             "sourceVoiceSHA256": "1fe4d83a2051ecf0bdf7f2b3c3947296756a6124123301214c901bd99bdcd999",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -3253,11 +3253,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "5988f5b53509fd24f8cec7e5e760fd4a740a9907ab33b3a6fb6d16e33013443b",
-            "url": "assets/b27db36e-2330-43e0-ab54-412fc41cc484/chibi-model-5988f5b53509fd24.gguf",
+            "sha256": "5658d0b06ae21bcde3643e3bd522c94a4310f1c391b53fea248e021a5c3e9087",
+            "url": "assets/b27db36e-2330-43e0-ab54-412fc41cc484/chibi-model-5658d0b06ae21bcd.gguf",
             "voiceID": "catalog-b27db36e-2330-43e0-ab54-412fc41cc484"
           },
           "previewAudio": {
@@ -3271,7 +3271,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "840f6096d4bb82f5bccacdf8afef8ddb80d8cdf2e0316a017a00cf0b3f90e899",
+            "checkpointSHA256": "1ec763835e6810ec21b82c7634ddd2400b2a6d6eac33e18c7e8fcd033b94ae94",
             "quantization": "Int4",
             "sourceVoiceSHA256": "dfe64f9ceb03b481bc03ed0e3a9a8d2b298eb49ce179d880db5660dfb07e437f",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -3330,11 +3330,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "5460ddc38a443d1f83cd76c123f28ecdfde0bef29ed16d5b77996a8b679e50bb",
-            "url": "assets/b36589a4-d610-4bee-8a8c-d0dda482a45e/chibi-model-5460ddc38a443d1f.gguf",
+            "sha256": "4ec325bc1cdbfe30ef7a99f15c740de6ca099231fe5838f502c9bfc53f00b574",
+            "url": "assets/b36589a4-d610-4bee-8a8c-d0dda482a45e/chibi-model-4ec325bc1cdbfe30.gguf",
             "voiceID": "catalog-b36589a4-d610-4bee-8a8c-d0dda482a45e"
           },
           "previewAudio": {
@@ -3348,7 +3348,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "0fad17d38bfba94f1975e70ee90dc43e0a8769566ddd0431b097b25cb90da653",
+            "checkpointSHA256": "486b4dc529efb08b4c775aa8b2fa7568b59deab7180528b0c12c1ff3b1c6331e",
             "quantization": "Int4",
             "sourceVoiceSHA256": "04232fed9f10695be1aec0b6878ae1e9709fadae1b4966486cf0d3c0b24bcba7",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -3407,11 +3407,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "b543a8c8848d52e558cc0599759d095ba45143c5d33d47701f3e0dd73589bf11",
-            "url": "assets/b7f81761-19dd-4b44-afd3-9d6c29f191e5/chibi-model-b543a8c8848d52e5.gguf",
+            "sha256": "5fc1577d773134b13cc3659cd4aa6ff550bdbc926d02585423b010570eea1db9",
+            "url": "assets/b7f81761-19dd-4b44-afd3-9d6c29f191e5/chibi-model-5fc1577d773134b1.gguf",
             "voiceID": "catalog-b7f81761-19dd-4b44-afd3-9d6c29f191e5"
           },
           "previewAudio": {
@@ -3425,7 +3425,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "5d111a1d40c8e6027b229812c3a7fa9adbd5a45cfaae2e93313b58a9e3f86bc3",
+            "checkpointSHA256": "a0e8b789e5a1ce96b06d4fec51f4be64d6b7b4c95a6bcfe9d322aaa54b23fa60",
             "quantization": "Int4",
             "sourceVoiceSHA256": "2a2015dc07ab2d8d225bab545755e0389197aa417375817d0b58a4b2814cb5f6",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -3484,11 +3484,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "9dcc47ab9a022808fbc8d60f3f12acea9df9f084d2d8a54bfe32ccbbb9d1cc24",
-            "url": "assets/b8cb38ee-b57a-44a6-990b-23515355752f/chibi-model-9dcc47ab9a022808.gguf",
+            "sha256": "ba13cdf3b353a13f79939a93d62b93e8429d47dd0b5ec2c6f2f723fb202a3e66",
+            "url": "assets/b8cb38ee-b57a-44a6-990b-23515355752f/chibi-model-ba13cdf3b353a13f.gguf",
             "voiceID": "catalog-b8cb38ee-b57a-44a6-990b-23515355752f"
           },
           "previewAudio": {
@@ -3502,7 +3502,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "297f73e036f81887556af1ce684130539f99c39a82f21a95810a78b6d1f04896",
+            "checkpointSHA256": "c0a2c4f58bc5fca7b6ef99f85841c7c23cbbdf91ea8ad1ca3bdbab40582650f6",
             "quantization": "Int4",
             "sourceVoiceSHA256": "911d09e8f2a0855b1154919b48ece430bf5f99f05e5ad842ccfbd2ca87bc80b1",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -3561,11 +3561,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "b886d6daee67da6893675962a404c58b985cf503795a1e7400ba4b3fb5bc606a",
-            "url": "assets/b95e12ae-47d3-4c7f-a38f-1d9bacc94bf1/chibi-model-b886d6daee67da68.gguf",
+            "sha256": "3a07dc0255792e35f16b3f0aeb5f71221ccd3e66c229ecf361d80954bbd4e16e",
+            "url": "assets/b95e12ae-47d3-4c7f-a38f-1d9bacc94bf1/chibi-model-3a07dc0255792e35.gguf",
             "voiceID": "catalog-b95e12ae-47d3-4c7f-a38f-1d9bacc94bf1"
           },
           "previewAudio": {
@@ -3579,7 +3579,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "ca349fe35b251fb609091f7c49ee8ccec2a8c4c57136d9b71b62c9c432821d34",
+            "checkpointSHA256": "ad881da59ca387c727bfe6297143961cef986db48d06c84c115e62899bdfb6f3",
             "quantization": "Int4",
             "sourceVoiceSHA256": "85fd55e632a1843e2d4f21afcdc2780946fc8789a2514fb5f90984e99c952680",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -3638,11 +3638,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "e3042f1a620a82fa69cfb745bc528f4bdf136671482e7dcb938972bb5e5e78e7",
-            "url": "assets/bb6acd21-a9ec-498d-b8fc-1c107bc8c3dc/chibi-model-e3042f1a620a82fa.gguf",
+            "sha256": "c534982aa0fbeff4a0cb4de8449a885f3b4af7f94abd67a2fcbd32000d91b5b5",
+            "url": "assets/bb6acd21-a9ec-498d-b8fc-1c107bc8c3dc/chibi-model-c534982aa0fbeff4.gguf",
             "voiceID": "catalog-bb6acd21-a9ec-498d-b8fc-1c107bc8c3dc"
           },
           "previewAudio": {
@@ -3656,7 +3656,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "07472a33705f1c6bd3fb94e44381d3ed7aced6eeccdc5748d936bf1e283131c7",
+            "checkpointSHA256": "77b844d99d70021bb1a3fd308a7529f61072f5b9122553218dfa90fcf4819433",
             "quantization": "Int4",
             "sourceVoiceSHA256": "dc53bac40c51bc08f5e462f6ae53776374bdc3e03d6280cf41ab26143d13bead",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -3715,11 +3715,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "8b87a7b72e65f9c9c67291af7877bca573adf462020379f5f447282490566fa6",
-            "url": "assets/be097f64-6576-43bc-a187-fa29dd3f4c64/chibi-model-8b87a7b72e65f9c9.gguf",
+            "sha256": "f0a207c4336a2fcf37c9499a446f0f1a40a6222e15a6803c1c7b0de50cb4e106",
+            "url": "assets/be097f64-6576-43bc-a187-fa29dd3f4c64/chibi-model-f0a207c4336a2fcf.gguf",
             "voiceID": "catalog-be097f64-6576-43bc-a187-fa29dd3f4c64"
           },
           "previewAudio": {
@@ -3733,7 +3733,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "5a6f20db7568cb6630593d79be47e63467715185fab61ba764281f1a83449587",
+            "checkpointSHA256": "04bcfb83d3b6fce25001a6185dc5f1ebd01931c4ecce94edfa2b02ccb526e82e",
             "quantization": "Int4",
             "sourceVoiceSHA256": "65e9ec91df313595f46f0d21b57906e4c7bb8499a26bfc47cad090939c3eba5b",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -3792,11 +3792,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "ce37c297d0399bde4737e890ea00063067db7ab76cf1eb0955432f7b205a17c1",
-            "url": "assets/c3fdcc3f-66cd-4742-acc2-8b8e26eb9985/chibi-model-ce37c297d0399bde.gguf",
+            "sha256": "d7d2b80d710d39681209b7ae56e03301602a91fd9f0225253d12a75a0b1a745c",
+            "url": "assets/c3fdcc3f-66cd-4742-acc2-8b8e26eb9985/chibi-model-d7d2b80d710d3968.gguf",
             "voiceID": "catalog-c3fdcc3f-66cd-4742-acc2-8b8e26eb9985"
           },
           "previewAudio": {
@@ -3810,7 +3810,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "f6517cb6ce5f62466c5fc3cc750987126ff0326417b3d2fbdf9e1b6263d394c5",
+            "checkpointSHA256": "3f4ba1c284e36d5172e2a527e0687546e8a852fbd026f658a2f2f8d985458323",
             "quantization": "Int4",
             "sourceVoiceSHA256": "27c3764b2ae0460b8a1080ea48e8085e52b61917fa99cf72f806aec7d6643754",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -3869,11 +3869,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "97bebda16147034bf9c27667a796343696b5fc27159001a04138f53ddfc62732",
-            "url": "assets/c9146bce-0698-4283-be17-70f518b4458d/chibi-model-97bebda16147034b.gguf",
+            "sha256": "2f9833c6c9dbfb3e954e79392686771fcb975903224ee553f4f60f1635ab2c47",
+            "url": "assets/c9146bce-0698-4283-be17-70f518b4458d/chibi-model-2f9833c6c9dbfb3e.gguf",
             "voiceID": "catalog-c9146bce-0698-4283-be17-70f518b4458d"
           },
           "previewAudio": {
@@ -3887,7 +3887,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "901cc8d17e9b4737b37e3f6da24613e30a487873ddf43b533079518b4d4d9814",
+            "checkpointSHA256": "c924fc5afccd24c9c93b1040e8bb1414f910b231bc98478799b0eacb08be8b43",
             "quantization": "Int4",
             "sourceVoiceSHA256": "ad174c57a49a91c1ccec81e2ed3303905e8c18c6a0b3c52c4f0b3202123269a3",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -3946,11 +3946,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "ad6256425de3a951646e7b007e25f42e5c76966b7fa284f42388dadd8f2fecd8",
-            "url": "assets/d2a4b3ea-e3c0-4f02-9fef-6622bc8c4bfb/chibi-model-ad6256425de3a951.gguf",
+            "sha256": "c81ec21e9a7ec6e44a81793306886df4c4dd3019003816524f551e9b83a12338",
+            "url": "assets/d2a4b3ea-e3c0-4f02-9fef-6622bc8c4bfb/chibi-model-c81ec21e9a7ec6e4.gguf",
             "voiceID": "catalog-d2a4b3ea-e3c0-4f02-9fef-6622bc8c4bfb"
           },
           "previewAudio": {
@@ -3964,7 +3964,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "7abaaadf2c569679fc0f9c11b941554830b2501ea1198ee82ddf20af141434cc",
+            "checkpointSHA256": "ecc063e861b6117744ec038fc568fab380386edad84a8958094d4e5c28249964",
             "quantization": "Int4",
             "sourceVoiceSHA256": "8c8ecefc791af134cc0372893eb477dd8fa159443729ddbf0c15e3dba8fb55b3",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -4023,11 +4023,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "6beb4b7fdfdc15012c813ce96b125e5447aefa574e12efe1488375930c5421f8",
-            "url": "assets/d6d37c6e-f27c-48a3-bb93-219b52c60548/chibi-model-6beb4b7fdfdc1501.gguf",
+            "sha256": "50e2dddfc418db3075a5381bcc3ff6cd1154fbd82a64c683d0f9534c8d24685d",
+            "url": "assets/d6d37c6e-f27c-48a3-bb93-219b52c60548/chibi-model-50e2dddfc418db30.gguf",
             "voiceID": "catalog-d6d37c6e-f27c-48a3-bb93-219b52c60548"
           },
           "previewAudio": {
@@ -4041,7 +4041,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "39d61af68cf91e350c0c7d474973145a99f56edb885d884a40aca57dd4df2862",
+            "checkpointSHA256": "0d3c43cea90c154846d4240d329ecb5a7c7f522a3611f212ff94d61657c247db",
             "quantization": "Int4",
             "sourceVoiceSHA256": "09feef61f553ea89157f19b852b1185bdde7ebcdc66522e0d6a789e96c5c5074",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -4100,11 +4100,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "cce38c52937ae5f3e0cdaab4cfabb7067fc9e269c515a563c748c9610e02bc6d",
-            "url": "assets/dbd5919d-ac03-427a-8f97-6e0a28b0ade6/chibi-model-cce38c52937ae5f3.gguf",
+            "sha256": "4d5b3e0feb8aeb25abcc8e5502704122b8d4f44b0591e88109d326369d9131b8",
+            "url": "assets/dbd5919d-ac03-427a-8f97-6e0a28b0ade6/chibi-model-4d5b3e0feb8aeb25.gguf",
             "voiceID": "catalog-dbd5919d-ac03-427a-8f97-6e0a28b0ade6"
           },
           "previewAudio": {
@@ -4118,7 +4118,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "d62ca78b7a56bc7943d0491a225c6f330deeaec11ac80961edabbf389843a48f",
+            "checkpointSHA256": "f5837b7cde9e56db04c69fbaa9df584a23b38daee181bb831410c7e99c776c88",
             "quantization": "Int4",
             "sourceVoiceSHA256": "9008c1adf3630f730d22fa0b4b1496c034e3b1f17f4fcc5409dbe4c4b69e5585",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -4177,11 +4177,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "1701a6314a1fdd8aa8df685b8b4f62cfb73d5b7b748f9617938bde48c26d0760",
-            "url": "assets/dddf34bb-7f06-4326-a0e3-ded29c7de029/chibi-model-1701a6314a1fdd8a.gguf",
+            "sha256": "7adc0c231c1bd8038acf8ff2257a404ece21fb4e3188e1efd8cb82f72b677704",
+            "url": "assets/dddf34bb-7f06-4326-a0e3-ded29c7de029/chibi-model-7adc0c231c1bd803.gguf",
             "voiceID": "catalog-dddf34bb-7f06-4326-a0e3-ded29c7de029"
           },
           "previewAudio": {
@@ -4195,7 +4195,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "c4fd4f25b761d19e3aa08aef7f1c373d598a896abb3c1ba52c05a317325fcbe4",
+            "checkpointSHA256": "5674daffa8892467426b4cd2cf1709c20d0b42aed4a7386549132d351f4709cc",
             "quantization": "Int4",
             "sourceVoiceSHA256": "ff1cda013fb8991710d827d636d9d48975026ee070472dbebe67a665093cb562",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -4254,11 +4254,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "d0c351560790f8440c87dc2ddd93c1a8641e3b669f6dce836a42ffa8f5e94645",
-            "url": "assets/eec2c05d-39ae-4537-a02e-947c7bcb2cf7/chibi-model-d0c351560790f844.gguf",
+            "sha256": "8d30262e7285513f131467a3e00ff05ae7a27630e81b19d8c8917b39eb755732",
+            "url": "assets/eec2c05d-39ae-4537-a02e-947c7bcb2cf7/chibi-model-8d30262e7285513f.gguf",
             "voiceID": "catalog-eec2c05d-39ae-4537-a02e-947c7bcb2cf7"
           },
           "previewAudio": {
@@ -4272,7 +4272,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "fb48010dc05dd217d4a5af5803a4d18d5a3cd6a95f61fe70ec0b52df402d63d5",
+            "checkpointSHA256": "eea8bbf060ac78904212da6946cadf8aebeb20dfe8f3cced6f2a08ab1fca9db2",
             "quantization": "Int4",
             "sourceVoiceSHA256": "c9f7b1457317ef922f9ce942cf7d72a77819531faad36ff835ac94c1199adbf5",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -4331,11 +4331,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "3fb8bf372d62ad60977ff37fbf08fd40c8879dab49fb693dba8d8e8d5ffbc309",
-            "url": "assets/f009d53a-1ab0-4d7f-a388-e1c38fa1a27c/chibi-model-3fb8bf372d62ad60.gguf",
+            "sha256": "d1dc2ba4db818fb083b33e83c34e09be08d69a493d2dcdb6a537d7bb4b258538",
+            "url": "assets/f009d53a-1ab0-4d7f-a388-e1c38fa1a27c/chibi-model-d1dc2ba4db818fb0.gguf",
             "voiceID": "catalog-f009d53a-1ab0-4d7f-a388-e1c38fa1a27c"
           },
           "previewAudio": {
@@ -4349,7 +4349,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "8ea88ac2e7e9bbf74af24b2a48845b1a82d40612e1937f7478bcf4807a3bc390",
+            "checkpointSHA256": "4f2e9361a88515fed7f57612f9a4ff240f5ea0c42d2f684ee7d3cba623778984",
             "quantization": "Int4",
             "sourceVoiceSHA256": "eee4a247df564bff6088bfc2811d0d8c9f246b46f8626cf76530ba73d81475bd",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -4408,11 +4408,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "29f7a6237ebefbc7803a2aabff624a33391f9acf88b57369a3ed3998f96e2091",
-            "url": "assets/f650d921-47e0-4232-a64c-6b5ce37b5113/chibi-model-29f7a6237ebefbc7.gguf",
+            "sha256": "9c034b0d5ffb028f2f91b3762343a007b366f7c28c2784bfec632162e2255648",
+            "url": "assets/f650d921-47e0-4232-a64c-6b5ce37b5113/chibi-model-9c034b0d5ffb028f.gguf",
             "voiceID": "catalog-f650d921-47e0-4232-a64c-6b5ce37b5113"
           },
           "previewAudio": {
@@ -4426,7 +4426,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "938176ce8280cc07b908ac77eec6e4baa0e4a7fbfd37b5c8aa99c20983dca251",
+            "checkpointSHA256": "b80ac3da8e6ad906f56a0f10382b5f90cf99b679a0818b6447aabe73ad13562d",
             "quantization": "Int4",
             "sourceVoiceSHA256": "9560213f540b0bfbf8cf2c01981350c442999b7a94115e77addd19b40d4dc918",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -4485,11 +4485,11 @@
             "url": "licenses/chibi-tts/LICENSE.txt"
           },
           "model": {
-            "bytes": 3101728,
+            "bytes": 3098624,
             "format": "chibi-tts-gguf/1",
             "minimumRuntime": "0.1.0",
-            "sha256": "f3ceb567d033ba47bd2f6e946378d570202472152513c039af8064f7d8c9d384",
-            "url": "assets/f77c9d60-9fc9-4a37-a05f-4853ac0099b3/chibi-model-f3ceb567d033ba47.gguf",
+            "sha256": "c9e7c369985e349a2b49909a235b0981f148f1e05df16b8ea64ad78919b5c25f",
+            "url": "assets/f77c9d60-9fc9-4a37-a05f-4853ac0099b3/chibi-model-c9e7c369985e349a.gguf",
             "voiceID": "catalog-f77c9d60-9fc9-4a37-a05f-4853ac0099b3"
           },
           "previewAudio": {
@@ -4503,7 +4503,7 @@
             "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
             "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
             "candidateTrainingSentences": 700,
-            "checkpointSHA256": "21d819965fbb59edfc30625f05aa5bae7412abf23b23340b7e7b4800b9e67ea1",
+            "checkpointSHA256": "b49141a64d5cb2477de93821b1e0f22947e5e683283d472123a39779a2f9eced",
             "quantization": "Int4",
             "sourceVoiceSHA256": "3ff17b3437229e2f73a7ee2da63455ffc507d1789a88616f505cd8672075dd97",
             "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",

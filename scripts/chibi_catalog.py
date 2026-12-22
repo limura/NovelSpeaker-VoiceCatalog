@@ -55,7 +55,9 @@ def validate_model(data,voice_id):
     assert m["chibi.layout"]==2 and m["chibi.weights"]=="q4"
     assert m["general.license"].lower()=="apache-2.0"
     assert m["chibi-tts.sample_rate"]==24000
-    assert len(m["chibi-tts.voices"])==3 and set(m["chibi-tts.voices"])=={"yamato","mio",voice_id}
+    speakers=m["chibi-tts.voices"]
+    # Existing three-speaker artifacts and single-speaker exports (same layout 2).
+    assert speakers==[voice_id] or (len(speakers)==3 and set(speakers)=={"yamato","mio",voice_id})
     return m
 
 def preview_check(data):

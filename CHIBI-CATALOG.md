@@ -4,9 +4,9 @@
 同じカタログで同じ話者の Irodori-TTS 音声と chibi-tts 音声を管理する。
 既存の schemaVersion=1 を維持し、未知のエンジンを無視できる後方互換の追加フィールドとする。
 
-> 公開予定 URL: https://limura.github.io/NovelSpeaker-VoiceCatalog/catalog.json
+> 公開 URL: https://limura.github.io/NovelSpeaker-VoiceCatalog/catalog.json
 > chibi-tts 試聴ページ: https://limura.github.io/NovelSpeaker-VoiceCatalog/?engine=chibi-tts（既定URLはIrodori-TTS）
-> 現時点のローカル試作は未公開。公開カタログに chibi-tts の項目がない間は空の一覧とする。
+> chibi-tts は2026年12月22日公開。12月23日に各GGUFを単独話者化。旧モデルと同じ3文のWAVを全59声で比較し完全一致を確認。
 
 ## データ形式
 
@@ -54,11 +54,11 @@ URLのクエリ、フラグメント、別オリジン、絶対パス、空セ�
         "url": "licenses/chibi-tts/LICENSE.txt"
       },
       "model": {
-        "bytes": 3101664,
+        "bytes": 3098560,
         "format": "chibi-tts-gguf/1",
         "minimumRuntime": "0.1.0",
-        "sha256": "72cc913b277a17243f83650ba9854056fc1308018049c5ce2e9acd349fa77658",
-        "url": "assets/59cbc335-c3f6-48e5-acaf-74081d643096/chibi-model-72cc913b277a1724.gguf",
+        "sha256": "eaa9a12efe754d075ead54ccaf98c96c1a03244dffa8537bfa1d8be36ed846cd",
+        "url": "assets/59cbc335-c3f6-48e5-acaf-74081d643096/chibi-model-eaa9a12efe754d07.gguf",
         "voiceID": "catalog-elder"
       },
       "previewAudio": {
@@ -72,7 +72,7 @@ URLのクエリ、フラグメント、別オリジン、絶対パス、空セ�
         "baseModel": "https://huggingface.co/simulacra-inc/chibi-tts",
         "baseRevision": "0742bc4f0a53d39597806fc383bbac3ead26c267",
         "candidateTrainingSentences": 700,
-        "checkpointSHA256": "2c33cee9454054f3d631b388d6cf2e5cee3fa858f52def4b83d4f0a0af0f51bf",
+        "checkpointSHA256": "5680b2ae19c240fdff78bc0fc789bf8d27445c61e2a0a561eb09c5f2f8bd9d34",
         "quantization": "Int4",
         "sourceVoiceSHA256": "3d6c44c8c0863367d21e2c95e50438e50f1e6fb55e934ededa59a40c24aa9f25",
         "teacherModel": "https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small",
@@ -98,7 +98,7 @@ URLのクエリ、フラグメント、別オリジン、絶対パス、空セ�
 5. 選択されたモデルだけをダウンロードし、長さとSHA-256を検証する。読み込み前にGGUF種別/ランタイム互換性を検証し、
    実際の内蔵話者一覧に model.voiceID が存在することを確認する。
 6. カタログから取り込む時は **指定した1話者だけ** を登録する。
-   各モデルに含まれる yamato/mio は付随する標準音声なので増やさない。
+   現行の配布モデルは目的の1話者だけを含む。旧3話者モデルの yamato/mio も引き続き登録しない。
    ユーザーが直接GGUFを指定する通常のインポートは従来どおり全話者を表示してよい。
 7. 同一カタログID・同一モデルSHA・同一voiceIDの再取り込みは冪等とする。
    ファイル保持はSHA-256で重複を避け、表示名はユーザが変更できる。メタデータの更新だけで音声モデルを強制更新しない。
@@ -125,4 +125,4 @@ python3 -m unittest discover -s scripts -p 'test_*.py'
 
 実行はローカルの公開用作業ツリーを生成するだけ。サイトの公開はしない。
 公開前に、生成された声を試聴し、利用条件・出典・追加学習の表示と端末での取り込みを確認する。
-既存の声が別のGGUFに差し替わることを防ぐため、同一IDのモデル更新は自動で拒否する（別途更新方針を決める）。
+既存の声が別のGGUFに差し替わることを防ぐため、同一IDのモデル更新は自動で拒否する。単独話者化など同一音声の形式変更は、元の話者埋め込みと位相ノイズ設定・共有重みを保ち、音声の完全一致を確認する明示的な移行として行う。新規公開時も単独話者GGUFを用意し、検証する。
