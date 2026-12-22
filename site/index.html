@@ -9,11 +9,16 @@
 <script src="catalog.js" defer></script>
 </head>
 <body>
-<header><div class="wrap"><p class="eyebrow">ことせかい / Irodori-TTS</p>
+<header><div class="wrap"><p class="eyebrow">ことせかい / 合成音声</p>
 <h1>声カタログ</h1>
-<p>声の雰囲気を読み比べ、気になるものを試聴できます。<br class="desktop">取り込むときは、ことせかいの「用意されたカタログから声を取り込む」を開いてください。</p>
+<p>声の雰囲気を読み比べ、気になるものを試聴できます。<br class="desktop">音声エンジン別に試聴できます。取り込みは対応アプリで行ってください。</p>
 </div></header>
 <main class="wrap">
+<nav class="engine-nav" aria-label="音声エンジン">
+<a id="engine-irodori" href="./">Irodori-TTS</a>
+<a id="engine-chibi" href="?engine=chibi-tts">chibi-tts</a>
+</nav>
+<p id="engine-description" class="engine-description">Irodori-TTSの声を試聴できます。</p>
 <label for="search">声を探す</label>
 <input type="search" id="search" placeholder="名前や説明で検索" disabled>
 <p id="status" role="status">カタログを読み込み中…</p>
@@ -21,7 +26,8 @@
 <noscript>一覧を表示するにはJavaScriptを有効にしてください。</noscript>
 </main>
 <footer class="wrap"><h2>生成元と利用について</h2>
-<p>ここにある声は合成音声です。試聴し、ことせかいに取り込んで読み上げに使えます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。モデル本体は配布していません。</p>
+<p>ここにある声は合成音声です。試聴し、対応アプリに取り込んで読み上げに使えます。実在の人物へのなりすましや、聞き手を誤認させる用途には使わないでください。Irodori-TTSの主モデル本体・制作データは配布していません。</p>
 <p>音声生成：<a href="https://github.com/Aratako/Irodori-TTS">Irodori-TTS（Aratako）</a> ／ 実行：<a href="https://github.com/nyosegawa/speech.cpp">speech.cpp</a> ／ <a href="https://github.com/limura/NovelSpeaker">ことせかい</a></p>
+<p id="chibi-legal" hidden>chibi-ttsの追加学習済みモデル：<a href="https://github.com/simulacra-inc/chibi-tts">chibi-tts（simulacra-inc）</a> / <a href="licenses/chibi-tts/LICENSE.txt">Apache-2.0</a> / <a href="licenses/chibi-tts/NOTICE.txt">出典・変更内容</a>。教師音声と学習データ本体は配布していません。</p>
 </footer>
 </body></html>

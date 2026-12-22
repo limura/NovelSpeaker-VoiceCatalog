@@ -1,6 +1,7 @@
 """Validate the exact files shipped to Pages; fail on assets not in the manifest."""
 import hashlib, io, json, re, struct, uuid, zipfile
 from pathlib import Path
+from chibi_catalog import validate_voice
 
 site=Path("site")
 read=lambda p:(site/p).read_bytes()
@@ -52,6 +53,7 @@ for v in c["voices"]:
         record=archive["voices"][0]; gguf=z.read(name)
         assert record["id"]==ident and record["displayName"]==v["name"] and record["isDeleted"] is False
         assert record["compatibility"]==compat and gguf.startswith(b"GGUF") and digest(gguf)==record["contentSHA256"]==e["sha256"]
+    validate_voice(site,v,expected)
 entries=list(site.rglob("*"))
 assert not any(p.is_symlink() for p in entries)
 assert {p.relative_to(site).as_posix() for p in entries if p.is_file()}==expected
