@@ -1,5 +1,5 @@
 """End-to-end tests for validator with a real chibi fixture already in site/."""
-import hashlib, json, shutil, subprocess, sys, tempfile, unittest
+import hashlib, json, re, shutil, subprocess, sys, tempfile, unittest
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -23,6 +23,13 @@ class CatalogTest(unittest.TestCase):
         self.assertEqual(result.returncode,0,result.stderr)
     def invalid(self, result):
         self.assertNotEqual(result.returncode,0,result.stdout)
+    def test_app_name_spacing(self):
+        # 日本語の通常文字に隣接する場合だけ半角空白で区切る。括弧・句読点は除外。
+        japanese = r"[ぁ-ゖァ-ヺ一-龯々〆〇ー]"
+        missing = re.compile(r"(?<=" + japanese + r")ことせかい|ことせかい(?=" + japanese + r")")
+        for path in ("site/index.html", "site/catalog.js", "site/catalog.json", "README.md", "CHIBI-CATALOG.md"):
+            with self.subTest(path=path):
+                self.assertIsNone(missing.search((ROOT/path).read_text()), path)
     def test_current(self): self.valid(self.fixture())
     def test_current_has_one_speaker_per_model(self):
         from chibi_catalog import metadata
